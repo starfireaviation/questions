@@ -17,4 +17,4 @@ resources:
   - ingress.yaml
 images:
   - name: ghcr.io/starfireaviation/questions
-    newTag: 0.1.0
+    newTag: 0.1.1
