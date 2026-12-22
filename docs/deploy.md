@@ -70,7 +70,7 @@ An import adds and overwrites; it doesn't delete.
 
 | Symptom | Look at |
 |---|---|
-| Pods don't become ready after the first apply | `kubectl -n questions get cluster,pods`: the database may still be starting. The pods log `waiting for the database` |
+| Pods don't become ready after the first apply | `kubectl -n questions get cluster,pods`: the database may still be starting. The pods log `waiting for the database`; once or twice per start is normal, while k3s applies its network rules |
 | `can't read the questions; serving the last ones read` | The database is down. Reading and grading still work; changes don't. `kubectl -n questions describe cluster questions-db` |
 | `questions left out: their ACS code is not in the catalog` | An ACS revision removed the code. See [Updating the ACS](questions.md#updating-the-acs) |
 | 404 at `api.starfireaviation.com/questions` | `kubectl -n questions get ingress,middleware` |

@@ -45,6 +45,10 @@ spec:
             # Generation is off until this secret exists; see docs/deploy.md.
             - name: ANTHROPIC_API_KEY
               valueFrom: {secretKeyRef: {name: questions-anthropic, key: api-key, optional: true}}
+          # Keep serving while Traefik learns that this pod is going away;
+          # without it, a request or two during an update gets a 502.
+          lifecycle:
+            preStop: {sleep: {seconds: 5}}
           securityContext:
             readOnlyRootFilesystem: true
             allowPrivilegeEscalation: false
