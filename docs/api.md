@@ -45,7 +45,12 @@ misspelled filter is never ignored.
 | 400 | A parameter or the body is wrong |
 | 404 | No such certificate, code or question, or no questions for that quiz yet |
 | 413, 415 | The body is over 64 KB, or isn't sent as `application/json` |
+| 429 | Too many requests: over 50 in 10 seconds from one address. Wait 10 seconds |
 | 503 | Still starting: try again in a few seconds |
+
+**Rate limit:** Cloudflare allows 50 requests in 10 seconds from one IP address, counted across every service
+on `api.starfireaviation.com`. A classroom behind one connection shares it, so fetch a quiz once and grade it
+with one request, not one per question. A 429 comes from Cloudflare and isn't JSON.
 
 **Caching:** responses that can be cached have an `ETag` and `Cache-Control`. Send the `ETag` back in
 `If-None-Match` to get an empty 304 when nothing has changed. Questions may be a minute old.

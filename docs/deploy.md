@@ -10,7 +10,9 @@ The service runs on the k3s cluster in namespace `questions`:
 | Network policies | Only the app, its replica and the operator reach the database. Nothing reaches the admin port except `kubectl port-forward` |
 
 It needs the CloudNativePG operator, Traefik (k3s's own) and the `local-path` storage class, which the cluster
-has. No DNS or tunnel change is needed: the hostname is already routed.
+has. No DNS or tunnel change is needed: the hostname is already routed. Cloudflare's rate limit for the
+hostname covers this service too; its cache rule names only `/weather/v1/`, so requests here always reach the
+cluster, which is fine at this size.
 
 ## Deploying
 
