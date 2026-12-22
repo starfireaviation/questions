@@ -1,0 +1,15 @@
+# Every setting that isn't a secret; see the README for what each does.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: questions-config
+data:
+  ADDR: ":8080"
+  # No Service, Ingress or network policy leads to this port: the admin API is
+  # used through kubectl port-forward, which connects inside the pod.
+  ADMIN_ADDR: 127.0.0.1:8081
+  REFRESH_INTERVAL: 30s
+  MODEL: claude-opus-5-6
+  EFFORT: medium
+  LOG_FORMAT: json
+  LOG_LEVEL: info

@@ -1,0 +1,20 @@
+# PostgreSQL through the CloudNativePG operator: two instances on different
+# storage nodes. CNPG creates the secret questions-db-app, whose "uri" key the
+# app uses as DATABASE_URL.
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: questions-db
+spec:
+  instances: 2
+  bootstrap:
+    initdb: {database: questions, owner: questions}
+  storage: {size: 5Gi, storageClass: local-path}
+  resources:
+    requests: {cpu: 50m, memory: 128Mi}
+    limits: {memory: 512Mi}
+  affinity:
+    nodeSelector: {role: storage}
+    tolerations: [{key: role, value: storage, effect: NoSchedule}]
+    enablePodAntiAffinity: true
+    topologyKey: kubernetes.io/hostname

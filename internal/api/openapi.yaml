@@ -1,0 +1,388 @@
+openapi: 3.1.0
+info:
+  title: Starfire Aviation questions
+  version: "1"
+  license: {name: Apache-2.0, identifier: Apache-2.0}
+  description: |
+    Knowledge test practice questions built on the FAA's Airman Certification
+    Standards (ACS). Every question belongs to one ACS element, such as
+    `PA.I.A.K1`. The API is public and read-only; grading stores nothing.
+
+    Errors are `{"error": "..."}`. Cacheable responses carry an `ETag`: send it
+    back in `If-None-Match` to get an empty 304 when nothing has changed.
+servers:
+  - url: https://api.starfireaviation.com/questions
+tags:
+  - {name: ACS, description: What the FAA expects an applicant to know}
+  - {name: Questions}
+  - {name: Quizzes}
+  - {name: Service}
+paths:
+  /v1/certificates:
+    get:
+      tags: [ACS]
+      operationId: listCertificates
+      summary: The certificates and ratings, with element and question counts
+      responses:
+        "200":
+          description: Every certificate
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [certificates]
+                properties:
+                  certificates: {type: array, items: {$ref: "#/components/schemas/Certificate"}}
+  /v1/certificates/{id}:
+    get:
+      tags: [ACS]
+      operationId: getCertificate
+      summary: One certificate with its Areas of Operation and tasks
+      parameters:
+        - {name: id, in: path, required: true, schema: {type: string}, description: "Certificate id, such as `private`, or an old group abbreviation, such as `PVT`", example: private}
+      responses:
+        "200":
+          description: The certificate
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Certificate"
+                  - type: object
+                    required: [areas]
+                    properties:
+                      areas: {type: array, items: {$ref: "#/components/schemas/Area"}}
+        "404": {$ref: "#/components/responses/Error"}
+  /v1/acs:
+    get:
+      tags: [ACS]
+      operationId: listElements
+      summary: Search ACS elements
+      parameters:
+        - $ref: "#/components/parameters/certificate"
+        - $ref: "#/components/parameters/acs"
+        - $ref: "#/components/parameters/type"
+        - {name: q, in: query, schema: {type: string}, description: Text to find in the element or its task's title, example: fuel}
+        - $ref: "#/components/parameters/limit"
+        - $ref: "#/components/parameters/offset"
+      responses:
+        "200":
+          description: Matching elements, in ACS order
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Page"
+                  - type: object
+                    required: [elements]
+                    properties:
+                      elements: {type: array, items: {$ref: "#/components/schemas/Element"}}
+        "400": {$ref: "#/components/responses/Error"}
+  /v1/acs/{code}:
+    get:
+      tags: [ACS]
+      operationId: getACS
+      summary: An area, task or element, with the ids of its questions
+      parameters:
+        - {name: code, in: path, required: true, schema: {type: string}, description: "An ACS code at any level: `PA.I`, `PA.I.A` or `PA.I.A.K1`", example: PA.I.A.K1}
+      responses:
+        "200":
+          description: What the code names. `level` says which; an area also has `tasks`, a task has `area` and `elements`, and an element has `area`, `task`, `text` and `type`.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [level, code, questions]
+                properties:
+                  level: {type: string, enum: [area, task, element]}
+                  code: {type: string}
+                  questions: {type: array, items: {type: string}, description: Question ids at or below the code}
+        "404": {$ref: "#/components/responses/Error"}
+  /v1/questions:
+    get:
+      tags: [Questions]
+      operationId: listQuestions
+      summary: List published questions
+      parameters:
+        - $ref: "#/components/parameters/certificate"
+        - $ref: "#/components/parameters/acs"
+        - $ref: "#/components/parameters/type"
+        - $ref: "#/components/parameters/reviewed"
+        - $ref: "#/components/parameters/answers"
+        - $ref: "#/components/parameters/limit"
+        - $ref: "#/components/parameters/offset"
+      responses:
+        "200":
+          description: Matching questions, by id
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Page"
+                  - type: object
+                    required: [questions]
+                    properties:
+                      questions: {type: array, items: {$ref: "#/components/schemas/Question"}}
+        "400": {$ref: "#/components/responses/Error"}
+  /v1/questions/{id}:
+    get:
+      tags: [Questions]
+      operationId: getQuestion
+      summary: One question
+      parameters:
+        - $ref: "#/components/parameters/questionId"
+        - $ref: "#/components/parameters/answers"
+      responses:
+        "200":
+          description: The question
+          content: {application/json: {schema: {$ref: "#/components/schemas/Question"}}}
+        "404": {$ref: "#/components/responses/Error"}
+  /v1/questions/{id}/answers:
+    get:
+      tags: [Questions]
+      operationId: getAnswers
+      summary: A question's answers, which is correct, and why
+      parameters:
+        - $ref: "#/components/parameters/questionId"
+      responses:
+        "200":
+          description: The answers
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Solution"
+                  - type: object
+                    required: [id, answers]
+                    properties:
+                      id: {type: string}
+                      answers:
+                        type: array
+                        items:
+                          type: object
+                          required: [choice, text, correct]
+                          properties:
+                            choice: {type: string, enum: [A, B, C]}
+                            text: {type: string}
+                            correct: {type: boolean}
+        "404": {$ref: "#/components/responses/Error"}
+  /v1/quiz:
+    get:
+      tags: [Quizzes]
+      operationId: getQuiz
+      summary: Random questions, spread across the ACS tasks
+      parameters:
+        - $ref: "#/components/parameters/certificate"
+        - $ref: "#/components/parameters/acs"
+        - $ref: "#/components/parameters/type"
+        - $ref: "#/components/parameters/reviewed"
+        - {name: count, in: query, schema: {type: integer, minimum: 1, maximum: 100, default: 10}, description: How many questions; there may be fewer}
+        - {name: seed, in: query, schema: {type: integer, minimum: 0, maximum: 2147483647}, description: "Repeats a quiz: the same seed, filters and question bank give the same questions"}
+      responses:
+        "200":
+          description: The quiz, without its answers. Send the student's choices to `/v1/grade`.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [seed, count, questions]
+                properties:
+                  seed: {type: integer}
+                  count: {type: integer}
+                  questions: {type: array, items: {$ref: "#/components/schemas/Question"}}
+        "400": {$ref: "#/components/responses/Error"}
+        "404": {$ref: "#/components/responses/Error"}
+  /v1/grade:
+    post:
+      tags: [Quizzes]
+      operationId: grade
+      summary: Grade answers
+      description: Nothing is stored. Retired questions are still graded.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [answers]
+              additionalProperties: false
+              properties:
+                answers:
+                  type: array
+                  minItems: 1
+                  maxItems: 200
+                  items:
+                    type: object
+                    required: [id, choice]
+                    additionalProperties: false
+                    properties:
+                      id: {type: string}
+                      choice: {type: string, enum: [A, B, C, ""], description: Empty when the student gave no answer}
+            example: {answers: [{id: PA.I.A.K1-01, choice: A}]}
+      responses:
+        "200":
+          description: The result
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [total, correct, percent, passed, results, weakTasks]
+                properties:
+                  total: {type: integer}
+                  correct: {type: integer}
+                  percent: {type: number, description: Rounded down to one decimal place}
+                  passed: {type: boolean, description: "True from 70%, the FAA's passing score"}
+                  results:
+                    type: array
+                    items:
+                      allOf:
+                        - $ref: "#/components/schemas/Solution"
+                        - type: object
+                          required: [id, acsCode, choice, correct]
+                          properties:
+                            id: {type: string}
+                            acsCode: {type: string}
+                            choice: {type: string}
+                            correct: {type: boolean}
+                  weakTasks:
+                    type: array
+                    description: ACS tasks with a wrong answer, most missed first
+                    items:
+                      type: object
+                      required: [code, title, missed, asked]
+                      properties:
+                        code: {type: string}
+                        title: {type: string}
+                        missed: {type: integer}
+                        asked: {type: integer}
+        "400": {$ref: "#/components/responses/Error"}
+        "413": {$ref: "#/components/responses/Error"}
+        "415": {$ref: "#/components/responses/Error"}
+  /v1/status:
+    get:
+      tags: [Service]
+      operationId: getStatus
+      summary: The running version and how many questions there are
+      responses:
+        "200":
+          description: Status
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  version: {type: string}
+                  certificates: {type: integer}
+                  questions:
+                    type: object
+                    properties:
+                      published: {type: integer}
+                      reviewed: {type: integer, description: Published questions a person has checked}
+                  loadedAt: {type: string, format: date-time, description: When the questions were last read from the database}
+  /healthz:
+    get:
+      tags: [Service]
+      operationId: getHealth
+      summary: Whether the process is up
+      responses:
+        "200": {description: It is}
+components:
+  parameters:
+    certificate: {name: certificate, in: query, schema: {type: string}, description: "Certificate id, or an old group abbreviation (`PVT`, `IFR`, ...)", example: private}
+    acs: {name: acs, in: query, schema: {type: string}, description: "ACS codes at any level, separated by commas; matches what is at or below them", example: "PA.I,PA.III.A"}
+    type: {name: type, in: query, schema: {type: string}, description: "Element types, separated by commas: K (knowledge), R (risk management), S (skill)", example: "K,R"}
+    reviewed: {name: reviewed, in: query, schema: {type: boolean}, description: Only questions a person has (true) or hasn't (false) checked}
+    answers: {name: answers, in: query, schema: {type: boolean, default: false}, description: "Include `correctChoice`, `explanation` and `reference`"}
+    limit: {name: limit, in: query, schema: {type: integer, minimum: 1, maximum: 500, default: 50}}
+    offset: {name: offset, in: query, schema: {type: integer, minimum: 0, default: 0}}
+    questionId: {name: id, in: path, required: true, schema: {type: string}, example: PA.I.A.K1-01}
+  responses:
+    Error:
+      description: What was wrong
+      content:
+        application/json:
+          schema: {type: object, required: [error], properties: {error: {type: string}}}
+  schemas:
+    Page:
+      type: object
+      required: [total, limit, offset]
+      properties:
+        total: {type: integer, description: Matches on every page}
+        limit: {type: integer}
+        offset: {type: integer}
+    Certificate:
+      type: object
+      required: [id, name, document, elements, questions]
+      properties:
+        id: {type: string, example: private}
+        abbr: {type: string, example: PVT, description: The older Questions service's group abbreviation}
+        name: {type: string}
+        document: {type: string, description: "The FAA document, such as FAA-S-ACS-6C"}
+        elements: {type: integer}
+        questions: {type: integer}
+    Titled:
+      type: object
+      required: [code, title]
+      properties:
+        code: {type: string}
+        title: {type: string}
+        references: {type: string, description: "A task's FAA references"}
+    Area:
+      allOf:
+        - $ref: "#/components/schemas/Titled"
+        - type: object
+          properties:
+            questions: {type: integer}
+            tasks:
+              type: array
+              items:
+                allOf:
+                  - $ref: "#/components/schemas/Titled"
+                  - type: object
+                    properties:
+                      elements: {type: integer}
+                      questions: {type: integer}
+    Element:
+      type: object
+      required: [code, type, text, certificates, area, task]
+      properties:
+        code: {type: string, example: PA.I.C.K2a}
+        type: {type: string, enum: [K, R, S]}
+        text: {type: string}
+        parent: {type: string, description: "The element this is a part of: PA.I.C.K2 for PA.I.C.K2a"}
+        hasChildren: {type: boolean, description: True for an element that introduces a list of parts}
+        certificates: {type: array, items: {type: string}}
+        area: {$ref: "#/components/schemas/Titled"}
+        task: {$ref: "#/components/schemas/Titled"}
+    Solution:
+      type: object
+      required: [correctChoice, explanation, reference]
+      properties:
+        correctChoice: {type: string, enum: [A, B, C]}
+        explanation: {type: string}
+        reference: {type: string, example: 14 CFR 61.57(a)}
+    Question:
+      type: object
+      required: [id, acsCode, type, task, certificates, text, choices, reviewed]
+      properties:
+        id: {type: string}
+        acsCode: {type: string}
+        type: {type: string, enum: [K, R, S]}
+        task: {type: string}
+        certificates: {type: array, items: {type: string}}
+        text: {type: string}
+        choices:
+          type: array
+          minItems: 3
+          maxItems: 3
+          items:
+            type: object
+            required: [choice, text]
+            properties:
+              choice: {type: string, enum: [A, B, C]}
+              text: {type: string}
+        reviewed: {type: boolean, description: Whether a person has checked the question}
+        retired: {type: boolean, description: "True for a question no longer in lists and quizzes"}
+        correctChoice: {type: string, enum: [A, B, C], description: "Only with `answers=true`, like `explanation` and `reference`"}
+        explanation: {type: string}
+        reference: {type: string}

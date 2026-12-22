@@ -1,0 +1,48 @@
+# Who may connect to what in namespace questions. Nothing gets in unless a
+# policy below lets it. Ingress only: the app still reaches out (DNS, the
+# Claude API).
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-ingress
+spec:
+  podSelector: {}
+  policyTypes: [Ingress]
+---
+# Any pod in the cluster may use the public API and metrics (other Starfire
+# services, Prometheus). The admin port isn't here.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: app-public-port
+spec:
+  podSelector:
+    matchLabels: {app.kubernetes.io/name: questions}
+  policyTypes: [Ingress]
+  ingress:
+    - from: [{namespaceSelector: {}}]
+      ports: [{port: http}]
+---
+# Only the app, the other database instance (replication) and the
+# CloudNativePG operator reach the database.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: db-from-app
+spec:
+  podSelector:
+    matchLabels: {cnpg.io/cluster: questions-db}
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels: {app.kubernetes.io/name: questions}
+      ports: [{port: 5432}]
+    - from:
+        - podSelector:
+            matchLabels: {cnpg.io/cluster: questions-db}
+      ports: [{port: 5432}, {port: 8000}]
+    - from:
+        - namespaceSelector:
+            matchLabels: {kubernetes.io/metadata.name: cnpg-system}
+      ports: [{port: 5432}, {port: 8000}]

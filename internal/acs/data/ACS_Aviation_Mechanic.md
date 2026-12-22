@@ -1,0 +1,1325 @@
+# Aviation Mechanic — ACS Task Index (FAA-S-ACS-1)
+
+Machine-readable study index for the GroundSchool voice quiz. Element codes, task titles and references are taken verbatim from the FAA ACS. The ACS lists *what* must be known; the answers come from the listed references (14 CFR, AIM, FAA handbooks). Order below is the ACS order used by Sequential mode.
+
+
+## AM.I — Area of Operation I. General
+
+### AM.I.A — Task A. Fundamentals of Electricity and Electronics
+Seq: 1
+- AM.I.A.K1 [K] Electron theory (conventional flow vs. electron flow).
+- AM.I.A.K2 [K] Magnetism.
+- AM.I.A.K3 [K] Capacitance in a circuit.
+- AM.I.A.K4 [K] Inductance in a circuit.
+- AM.I.A.K5 [K] Alternating current (AC) electrical circuits.
+- AM.I.A.K6 [K] Direct current (DC) electrical circuits.
+- AM.I.A.K7 [K] Electrical laws and theory.
+  - AM.I.A.K7a [K] Ohm's Law
+  - AM.I.A.K7b [K] Kirchhoff's Laws
+  - AM.I.A.K7c [K] Watt's Law
+  - AM.I.A.K7d [K] Faraday's Law
+  - AM.I.A.K7e [K] Lenz's Law
+  - AM.I.A.K7f [K] Right-hand motor rule
+- AM.I.A.K8 [K] Electrical measurement tools, principles, and procedures.
+- AM.I.A.K9 [K] Voltage.
+  - AM.I.A.K9a [K] Regulation
+- AM.I.A.K10 [K] Current.
+- AM.I.A.K11 [K] Resistance.
+  - AM.I.A.K11a [K] Impedance
+  - AM.I.A.K11b [K] Resistance in series
+  - AM.I.A.K11c [K] Resistance in parallel
+  - AM.I.A.K11d [K] Total resistance
+- AM.I.A.K12 [K] Power.
+- AM.I.A.K13 [K] Series circuits.
+- AM.I.A.K14 [K] Parallel circuits.
+- AM.I.A.K15 [K] Aircraft batteries.
+- AM.I.A.K16 [K] Transformers.
+- AM.I.A.K17 [K] Circuit continuity.
+- AM.I.A.K18 [K] Controlling devices, including switches and relays.
+- AM.I.A.K19 [K] Protective devices, including fuses, circuit breakers, and current limiters.
+- AM.I.A.K20 [K] Resistor types and color coding.
+- AM.I.A.K21 [K] Semiconductors, including diodes, transistors, and integrated circuits.
+- AM.I.A.K22 [K] Digital logic, including RAM, ROM, NVRAM, logic gates, inverter, rectifier, and flip flop.
+- AM.I.A.K23 [K] Binary numbers.
+- AM.I.A.K24 [K] Electrostatic discharge.
+- AM.I.A.K25 [K] Electrical circuit drawings.
+- AM.I.A.K26 [K] Complex/combined circuits.
+- AM.I.A.K27 [K] AC and DC motors.
+- AM.I.A.R1 [R] Taking voltage, current, resistance, and capacitance measurements.
+- AM.I.A.R2 [R] Handling, storage, and inspection of different types of batteries (i.e., lead acid, NiCad, lithium ion, gel cell).
+- AM.I.A.R3 [R] High-voltage circuits (e.g., strobe lighting).
+- AM.I.A.R4 [R] Working around batteries.
+- AM.I.A.S1 [S] Perform circuit continuity test.
+- AM.I.A.S2 [S] Measure voltage.
+- AM.I.A.S3 [S] Measure current.
+- AM.I.A.S4 [S] Measure resistance.
+- AM.I.A.S5 [S] Test a switch or relay.
+- AM.I.A.S6 [S] Test a fuse or circuit breaker.
+- AM.I.A.S7 [S] Read and interpret aircraft electrical circuit diagrams, and symbols, including solid state devices and logic functions.
+- AM.I.A.S8 [S] Troubleshoot a circuit.
+- AM.I.A.S9 [S] Identify symbols used in electrical and electronic schematic diagrams (e.g., grounds, shields, resistors, capacitors, fuses, circuit breakers, batteries, diodes, transistors, and integrated circuits).
+- AM.I.A.S10 [S] Demonstrate how to test for short-circuit and open-circuit conditions.
+- AM.I.A.S11 [S] Measure voltage drop across a resistor.
+- AM.I.A.S12 [S] Determine or measure for open electrical circuits.
+- AM.I.A.S13 [S] Inspect an aircraft battery.
+- AM.I.A.S14 [S] Service an aircraft battery.
+
+### AM.I.B — Task B. Aircraft Drawings
+Seq: 2
+- AM.I.B.K1 [K] Drawings, blueprints, sketches, charts, graphs, and system schematics, including commonly used lines, symbols, and terminology.
+- AM.I.B.K2 [K] Repair or alteration of an aircraft system or component(s) using drawings, blueprints, or system schematics to determine whether it conforms to its type design.
+- AM.I.B.K3 [K] Inspection of an aircraft system or component(s) using drawings, blueprints, or system schematics.
+- AM.I.B.K4 [K] Terms used in conjunction with aircraft drawings, blueprints, or system schematics.
+- AM.I.B.R1 [R] Interpretation of plus or minus tolerances as depicted on aircraft drawings.
+- AM.I.B.R2 [R] Specifications for design of alterations and repairs.
+- AM.I.B.R3 [R] Applicability of the drawing or schematic to the particular aircraft by model and serial number.
+- AM.I.B.R4 [R] Identification of the current version and applicability of drawing being used.
+- AM.I.B.S1 [S] Draw a sketch of a repair or alteration.
+- AM.I.B.S2 [S] Identify the meaning of lines and symbols used in an aircraft drawing.
+- AM.I.B.S3 [S] Interpret dimensions used in an aircraft drawing.
+- AM.I.B.S4 [S] Identify changes on an aircraft drawing.
+- AM.I.B.S5 [S] Determine material requirements from an aircraft drawing.
+- AM.I.B.S6 [S] Interpret graphs and charts.
+
+### AM.I.C — Task C. Weight and Balance
+Seq: 3
+- AM.I.C.K1 [K] Weight and balance terminology.
+- AM.I.C.K2 [K] Purpose for weighing an aircraft.
+- AM.I.C.K3 [K] Weighing procedures, including the general preparations for weighing, with emphasis on aircraft weighing area considerations.
+- AM.I.C.K4 [K] Procedures for calculation of the following: arm, positive or negative moment, center of gravity (CG), or moment index.
+- AM.I.C.K5 [K] Purpose and application of weight and CG limits.
+- AM.I.C.K6 [K] Purpose of determining CG.
+- AM.I.C.K7 [K] Adverse loading considerations and how to calculate if adverse loading causes an out-of-limit condition.
+- AM.I.C.K8 [K] Determine proper empty weight configuration.
+- AM.I.C.K9 [K] Proper ballast placement.
+- AM.I.C.K10 [K] Jacking an aircraft.
+- AM.I.C.R1 [R] Situations and conditions when jacking an aircraft.
+- AM.I.C.R2 [R] Aircraft weighing procedures.
+- AM.I.C.R3 [R] Use of scales.
+- AM.I.C.R4 [R] Aerodynamic effect of CG that is forward or aft of CG limits.
+- AM.I.C.R5 [R] Aerodynamic and performance effects of weight in excess of limits.
+- AM.I.C.S1 [S] Research and explain the procedures for weighing an aircraft.
+- AM.I.C.S2 [S] Perform weight and balance calculations.
+- AM.I.C.S3 [S] Calculate ballast weight shift and required weight location.
+- AM.I.C.S4 [S] Check aircraft weighing scales for calibration.
+- AM.I.C.S5 [S] Calculate weight and balance for an aircraft after an equipment change.
+- AM.I.C.S6 [S] Compute forward and aft loaded CG limit.
+- AM.I.C.S7 [S] Create a maintenance record for a weight and balance change.
+- AM.I.C.S8 [S] Compute the empty weight and empty weight CG of an aircraft.
+- AM.I.C.S9 [S] Calculate the moment of an item of equipment.
+- AM.I.C.S10 [S] Identify tare items.
+- AM.I.C.S11 [S] Locate weight and balance information.
+- AM.I.C.S12 [S] Locate datum.
+- AM.I.C.S13 [S] Locate weight and balance placarding and limitation requirements for an aircraft.
+- AM.I.C.S14 [S] Revise an aircraft equipment list after equipment change.
+- AM.I.C.S15 [S] Calculate the change needed to correct an out of balance condition.
+- AM.I.C.S16 [S] Determine an aircraft’s CG range using aircraft specifications, Type Certificate Data Sheets (TCDSs), and aircraft listings.
+- AM.I.C.S17 [S] Calculate a weight change and complete required records.
+
+### AM.I.D — Task D. Fluid Lines and Fittings
+Seq: 4
+- AM.I.D.K1 [K] Tubing and hose materials, applications, sizes, and fittings.
+- AM.I.D.K2 [K] Rigid line or flexible hose material identification.
+- AM.I.D.K3 [K] Rigid line fabrication, installation, and inspection techniques/practices.
+- AM.I.D.K4 [K] Flexible hose fabrication, installation, and inspection techniques/practices.
+- AM.I.D.K5 [K] Importance of using a torque wrench when securing fluid hose and line fittings.
+- AM.I.D.K6 [K] Use of torque seal or similar witness techniques after installing critical fluid hose and line fittings.
+- AM.I.D.R1 [R] System configuration prior to and during maintenance.
+- AM.I.D.R2 [R] Use of required safety equipment.
+- AM.I.D.R3 [R] Hazardous fluids.
+- AM.I.D.R4 [R] High-pressure fluid systems.
+- AM.I.D.R5 [R] A twisted hose.
+- AM.I.D.R6 [R] A loosened fitting or a hose that has moved out of position.
+- AM.I.D.R7 [R] Use of tools while applying torque to a fluid line.
+- AM.I.D.S1 [S] Fabricate a rigid line with a flare and a bend.
+- AM.I.D.S2 [S] Install an aircraft rigid line.
+- AM.I.D.S3 [S] Install an aircraft flexible hose.
+- AM.I.D.S4 [S] Perform a rigid line or flexible hose inspection.
+- AM.I.D.S5 [S] Identify installation and security requirements for rigid lines and flexible hoses.
+- AM.I.D.S6 [S] Identify fluid lines, pneumatic lines, and fittings.
+- AM.I.D.S7 [S] Fabricate a flexible hose.
+- AM.I.D.S8 [S] Fabricate a flareless-fitting-tube connection.
+
+### AM.I.E — Task E. Aircraft Materials, Hardware, and Processes
+Seq: 5
+- AM.I.E.K1 [K] Materials commonly used in aircraft and their general application.
+- AM.I.E.K2 [K] Heat treatment and metal working processes.
+- AM.I.E.K3 [K] Forces placed on aircraft materials (e.g., tension, compression, torsion, bending, strain, and shear).
+- AM.I.E.K4 [K] Hardware commonly used in aircraft (e.g., bolts, nuts, screws, pins, washers, turnlock fasteners, cables, cable fittings, and rigid line couplings).
+- AM.I.E.K5 [K] Safety wire and safety clip requirements and techniques.
+- AM.I.E.K6 [K] Precision measurement tools, principles, and procedures.
+- AM.I.E.K7 [K] Soldering preparation, types of solder, and flux usage.
+- AM.I.E.K8 [K] Torquing tools, principles, and procedures.
+- AM.I.E.K9 [K] Suitability and compatibility of materials and hardware used for maintenance.
+- AM.I.E.K10 [K] Relationship between torque and fastener preload.
+- AM.I.E.K11 [K] Identification markings on materials and hardware.
+- AM.I.E.K12 [K] Characteristics of acceptable welds.
+- AM.I.E.K13 [K] Characteristics of unacceptable welds.
+- AM.I.E.K14 [K] Procedures for weld repairs.
+- AM.I.E.R1 [R] Use of personal protective equipment (PPE).
+- AM.I.E.R2 [R] Improper torque.
+- AM.I.E.R3 [R] Used hardware or suspected unapproved parts (SUPS).
+- AM.I.E.R4 [R] Torquing techniques on critical, highly-stressed fasteners.
+- AM.I.E.S1 [S] Install safety wire on nuts, bolts, and turnbuckles.
+- AM.I.E.S2 [S] Determine and properly torque aircraft hardware.
+- AM.I.E.S3 [S] Inspect and check welds.
+- AM.I.E.S4 [S] Identify aircraft materials and hardware based on manufacturer’s markings.
+- AM.I.E.S5 [S] Select and install aircraft bolts.
+- AM.I.E.S6 [S] Make precision measurements with an instrument that has a Vernier scale.
+- AM.I.E.S7 [S] Check the concentricity of a shaft.
+- AM.I.E.S8 [S] Identify aircraft control cable components.
+- AM.I.E.S9 [S] Fabricate a cable assembly using a swaged-end fitting.
+- AM.I.E.S10 [S] Select the correct aluminum alloy for a structural repair.
+- AM.I.E.S11 [S] Identify rivets by physical characteristics.
+- AM.I.E.S12 [S] Determine suitability of materials for aircraft repairs.
+- AM.I.E.S13 [S] Distinguish between heat-treated and non-heat-treated aluminum alloys.
+- AM.I.E.S14 [S] Check for proper calibration of a micrometer.
+
+### AM.I.F — Task F. Ground Operations and Servicing
+Seq: 6
+- AM.I.F.K1 [K] Aircraft towing procedures.
+- AM.I.F.K2 [K] Aircraft securing procedures.
+- AM.I.F.K3 [K] Aviation fueling/defueling procedures.
+- AM.I.F.K4 [K] Airport operation area procedures and ATC communications, including runway incursion prevention.
+- AM.I.F.K5 [K] Engine starting, ground operation, and aircraft taxiing procedures.
+- AM.I.F.K6 [K] Types/classes of fire extinguishers and procedures.
+- AM.I.F.K7 [K] Aircraft oil, hydraulic and pneumatic, and deicing servicing procedures.
+- AM.I.F.K8 [K] Oxygen system servicing procedures.
+- AM.I.F.K9 [K] Characteristics of aviation gasoline and turbine fuels, including basic types and means of identification.
+- AM.I.F.K10 [K] Fuel additives commonly used in the field.
+- AM.I.F.K11 [K] Use of approved grades/types of fuel in aircraft engines.
+- AM.I.F.K12 [K] Tool and hardware use and accountability.
+- AM.I.F.K13 [K] Material handling.
+- AM.I.F.K14 [K] Parts protections.
+- AM.I.F.K15 [K] Hazardous materials, Safety Data Sheets (SDS), and PPE.
+- AM.I.F.K16 [K] Foreign object damage effects.
+- AM.I.F.R1 [R] Preparing to tow an aircraft.
+- AM.I.F.R2 [R] Connecting external power equipment to an aircraft.
+- AM.I.F.R3 [R] Fueling/defueling ungrounded aircraft or using improper equipment.
+- AM.I.F.R4 [R] Misfueling and using incorrect or contaminated fuel.
+- AM.I.F.R5 [R] Oxygen system servicing.
+- AM.I.F.R6 [R] Engine start/run-up without using a checklist.
+- AM.I.F.R7 [R] Engine starting and ground operations.
+- AM.I.F.R8 [R] Engine starting and operation while troubleshooting or adjusting engine controls.
+- AM.I.F.R9 [R] Ground operation of an aircraft engine with cowling removed contrary to manufacturer instructions.
+- AM.I.F.R10 [R] Ground operation of aircraft in the vicinity of other aircraft or ground support equipment.
+- AM.I.F.S1 [S] Perform a foreign object damage control procedure.
+- AM.I.F.S2 [S] Connect external power to an aircraft.
+- AM.I.F.S3 [S] Prepare an aircraft for towing.
+- AM.I.F.S4 [S] Use appropriate hand signals for the movement of aircraft.
+- AM.I.F.S5 [S] Inspect an aircraft fuel system for water and foreign object debris (FOD) contamination.
+- AM.I.F.S6 [S] Identify different grades of aviation fuel.
+- AM.I.F.S7 [S] Select an approved fuel for an aircraft.
+- AM.I.F.S8 [S] Prepare an aircraft for fueling.
+- AM.I.F.S9 [S] Follow a checklist to start up or shut down an aircraft reciprocating or turbine engine.
+- AM.I.F.S10 [S] Identify procedures for extinguishing fires in an engine induction system.
+- AM.I.F.S11 [S] Secure an aircraft.
+- AM.I.F.S12 [S] Locate and explain procedures for securing a turbine-powered aircraft after engine shutdown.
+
+### AM.I.G — Task G. Cleaning and Corrosion Control
+Seq: 7
+- AM.I.G.K1 [K] Aircraft cleaning procedures.
+- AM.I.G.K2 [K] Corrosion theory and causation.
+- AM.I.G.K3 [K] Types and effects of corrosion.
+- AM.I.G.K4 [K] Corrosion-prone areas in aircraft.
+- AM.I.G.K5 [K] Corrosion preventive maintenance procedures.
+- AM.I.G.K6 [K] Corrosion identification and inspection.
+- AM.I.G.K7 [K] Corrosion removal and treatment procedures.
+- AM.I.G.K8 [K] Corrosion preventive compounds (CPC) (e.g., waxy sealants, thin-film dielectrics).
+- AM.I.G.K9 [K] Selection of optimal CPC and frequency of treatment.
+- AM.I.G.K10 [K] Use of high-pressure application equipment.
+- AM.I.G.K11 [K] Improper use of cleaners on aluminum or composite materials.
+- AM.I.G.K12 [K] Dissimilar metals causing accelerated corrosion and role of protective barriers to mitigate this risk.
+- AM.I.G.K13 [K] Conversion coatings.
+- AM.I.G.K14 [K] Materials used for protection of airframe structures.
+- AM.I.G.K15 [K] Primer materials.
+- AM.I.G.K16 [K] Topcoat materials.
+- AM.I.G.K17 [K] Surface preparation for a desired finishing material.
+- AM.I.G.K18 [K] Effects of ambient conditions on finishing materials.
+- AM.I.G.K19 [K] Effects of improper surface preparation on finishing materials.
+- AM.I.G.K20 [K] Regulatory requirements for replacing identification, registration markings, and placards.
+- AM.I.G.K21 [K] Inspection of aircraft finishes.
+- AM.I.G.K22 [K] Safety practices/precautions when using finishing materials (e.g., PPE, fire prevention).
+- AM.I.G.K23 [K] Finishing materials application techniques and practices.
+- AM.I.G.K24 [K] Control surface balance considerations after refinishing.
+- AM.I.G.R1 [R] Health concerns when using paints, solvents, finishing materials, and processes.
+- AM.I.G.R2 [R] Ventilation.
+- AM.I.G.R3 [R] Identification of materials and processes to be used for cleaning or corrosion treatment on a given part or structure to prevent further damage.
+- AM.I.G.R4 [R] SDS PPE instructions for products during removal and treatment of corrosion.
+- AM.I.G.R5 [R] Working with flammable chemicals.
+- AM.I.G.R6 [R] Disposal of chemicals and waste materials.
+- AM.I.G.R7 [R] Use of PPE when working with paints and solvents.
+- AM.I.G.R8 [R] Application of finishing materials.
+- AM.I.G.S1 [S] Perform a portion of an aircraft corrosion inspection.
+- AM.I.G.S2 [S] Identify, select, and use aircraft corrosion prevention/cleaning materials.
+- AM.I.G.S3 [S] Apply corrosion prevention/coating materials.
+- AM.I.G.S4 [S] Inspect finishes and identify defects.
+- AM.I.G.S5 [S] Inspect an aircraft compartment for corrosion.
+- AM.I.G.S6 [S] Identify procedures to clean and protect plastics.
+- AM.I.G.S7 [S] Determine location and size requirements for aircraft registration numbers.
+- AM.I.G.S8 [S] Prepare composite surface for painting.
+- AM.I.G.S9 [S] Identify finishing materials and appropriate thinners.
+- AM.I.G.S10 [S] Layout and mask a surface in preparation for painting.
+- AM.I.G.S11 [S] Prepare metal surface for painting.
+- AM.I.G.S12 [S] Determine what paint system can be used on a given aircraft.
+- AM.I.G.S13 [S] Apply etch solution and conversion coating.
+- AM.I.G.S14 [S] Identify types of protective finishes.
+
+### AM.I.H — Task H. Mathematics
+Seq: 8
+- AM.I.H.K1 [K] Areas of various geometrical shapes.
+- AM.I.H.K2 [K] Volumes of various geometrical shapes.
+- AM.I.H.K3 [K] Definitions, descriptions and use of geometrical terms, including but not limited to any of the following: polygon, pi, diameter, radius, and hypotenuse.
+- AM.I.H.K4 [K] Ratio problems, including examples of where or how they may be used in relation to aircraft maintenance or system(s) operation.
+- AM.I.H.K5 [K] Proportion and percentage problems, including examples of where or how they may be used in relation to aircraft maintenance or system(s) operation.
+- AM.I.H.K6 [K] Algebraic operations, including examples of where or how they may be used in relation to aircraft maintenance.
+- AM.I.H.K7 [K] Conditions or areas in which metric conversion may be necessary.
+- AM.I.H.K8 [K] Scientific (exponential) notation, decimal notation, fractional notation, binary notation, and conversion between these various forms of numeric notation.
+- AM.I.H.K9 [K] Rounding numbers.
+- AM.I.H.K10 [K] Powers and special powers.
+- AM.I.H.K11 [K] Measurement systems.
+- AM.I.H.K12 [K] Use of positive and negative integers in mathematical operations.
+- AM.I.H.K13 [K] Basic mathematic functions (addition, subtraction, multiplication, division).
+- AM.I.H.R1 [R] Precedence of operations when solving an algebraic equation.
+- AM.I.H.R2 [R] Use of both positive and negative integers in mathematical operations.
+- AM.I.H.R3 [R] Rounding off calculations.
+- AM.I.H.S1 [S] Determine the square root of given numbers.
+- AM.I.H.S2 [S] Compute the volume of a cylinder.
+- AM.I.H.S3 [S] Compute the area of a wing.
+- AM.I.H.S4 [S] Calculate the volume of a shape, such as a baggage compartment or fuel tank.
+- AM.I.H.S5 [S] Convert between fractional and decimal numbers.
+- AM.I.H.S6 [S] Compare two numerical values using ratios.
+- AM.I.H.S7 [S] Compute compression ratio.
+- AM.I.H.S8 [S] Compute the torque value when converting from inch-pounds to foot-pounds or from foot-pounds to inch-pounds.
+
+### AM.I.I — Task I. Regulations, Maintenance Forms, Records, and Publications
+Seq: 9
+- AM.I.I.K1 [K] Privileges and limitations of a mechanic certificate.
+- AM.I.I.K2 [K] Recent experience requirements and how to re-establish once lost.
+- AM.I.I.K3 [K] Maintenance record entry for approval for return to service after maintenance and alterations.
+- AM.I.I.K4 [K] Maintenance record entry for approval for return to service after inspection.
+- AM.I.I.K5 [K] The purpose and use of FAA forms (e.g., FAA Forms 337, 8010-4, 8100-2, 8130-3).
+- AM.I.I.K6 [K] Maintenance terminology as defined in 14 CFR part 1 (e.g., time in service, maintenance, preventive maintenance, major alteration, major repair, minor alteration, minor repair).
+- AM.I.I.K7 [K] Criteria and responsibility for determining whether a repair or alteration is major or minor.
+- AM.I.I.K8 [K] The regulatory framework, including general subject matter of the parts of 14 CFR relevant to aircraft maintenance and mechanics.
+- AM.I.I.K9 [K] Agency publications and guidance materials, including aircraft specifications, TCDSs, advisory circulars (AC), and airworthiness directives (AD).
+- AM.I.I.K10 [K] Alternative Method of Compliance (AMOC) for an AD.
+- AM.I.I.K11 [K] Manufacturer publications, including maintenance manuals, service bulletins, maintenance alerts, and master minimum equipment lists.
+- AM.I.I.K12 [K] FAA databases and resources available, including TCDSs and supplemental type certificates.
+- AM.I.I.K13 [K] Compliance requirements for manufacturer-specified methods, techniques, and practices.
+- AM.I.I.K14 [K] Compliance requirements for manufacturer-specified maintenance and inspection intervals.
+- AM.I.I.K15 [K] FAA-approved maintenance data, including maintenance manuals and other methods, techniques, and practices acceptable by the administrator.
+- AM.I.I.K16 [K] Difference between approved data and acceptable data, and when each is required.
+- AM.I.I.K17 [K] FAA-approved airworthiness limitations.
+- AM.I.I.K18 [K] Alert, caution, and warning indications; and the basic definition of warnings, cautions, and notes that are used in maintenance and operating manuals.
+- AM.I.I.K19 [K] Inoperative equipment.
+- AM.I.I.K20 [K] Discrepancy records or placards.
+- AM.I.I.K21 [K] Usable on (effectivity) codes in parts manuals.
+- AM.I.I.K22 [K] Methods used to establish the serial number effectivity of an item.
+- AM.I.I.K23 [K] Mechanic address change notification procedures.
+- AM.I.I.R1 [R] Completeness or accuracy of documentation.
+- AM.I.I.R2 [R] Use of SDS.
+- AM.I.I.R3 [R] Complacency during documentation phase of maintenance procedures.
+- AM.I.I.R4 [R] Adherence to warnings, cautions, or notes in maintenance and operational manuals.
+- AM.I.I.R5 [R] Determination of component applicability to a given aircraft.
+- AM.I.I.S1 [S] Complete an FAA Form 337 for a major repair or alteration.
+- AM.I.I.S2 [S] Examine an FAA Form 337 for accuracy.
+- AM.I.I.S3 [S] Determine an aircraft's inspection status by reviewing the aircraft's maintenance records.
+- AM.I.I.S4 [S] Complete an aircraft maintenance record entry for the compliance of a reoccurring AD for a specific airframe, aircraft engine, appliance, or propeller.
+- AM.I.I.S5 [S] Compare an equipment list for an aircraft to equipment installed.
+- AM.I.I.S6 [S] Locate applicable FAA aircraft specifications and FAA TCDS for an aircraft or component.
+- AM.I.I.S7 [S] Complete an aircraft maintenance record entry for return to service.
+- AM.I.I.S8 [S] Determine applicability of an AD.
+- AM.I.I.S9 [S] Check a Technical Standard Order (TSO) or part manufacturing authorization for the proper markings.
+- AM.I.I.S10 [S] Use a manufacturer’s illustrated parts catalog to locate a specific part number and applicability.
+- AM.I.I.S11 [S] Locate supplemental type certificates applicable to a specific aircraft.
+- AM.I.I.S12 [S] Determine the conformity of aircraft instrument range markings and placarding.
+- AM.I.I.S13 [S] Determine approved replacement parts for installation on a given aircraft.
+- AM.I.I.S14 [S] Determine maximum allowable weight of a specific aircraft.
+- AM.I.I.S15 [S] Determine whether a given repair or alteration is major or minor.
+- AM.I.I.S16 [S] Determine applicability of approved data for a major repair.
+- AM.I.I.S17 [S] Explain the difference between “approved data” (required for major repair/alteration) and “acceptable data” (required for minor repair/alteration).
+- AM.I.I.S18 [S] Complete a 100-hour inspection aircraft maintenance record entry.
+
+### AM.I.J — Task J. Physics for Aviation
+Seq: 10
+- AM.I.J.K1 [K] Matter and energy.
+- AM.I.J.K2 [K] Work, power, force, and motion.
+- AM.I.J.K3 [K] Simple machines and mechanics.
+- AM.I.J.K4 [K] Heat and pressure.
+- AM.I.J.K5 [K] Bernoulli’s Principle.
+- AM.I.J.K6 [K] Newton’s Law of Motion.
+- AM.I.J.K7 [K] Gas law and fluid mechanics.
+- AM.I.J.K8 [K] Theory of flight (aerodynamics).
+- AM.I.J.K9 [K] Standard atmosphere and factors affecting atmospheric conditions.
+- AM.I.J.K10 [K] Primary and secondary aircraft flight controls.
+- AM.I.J.K11 [K] Additional aerodynamic devices, including vortex generators, wing fences, and stall strips.
+- AM.I.J.K12 [K] Relationship between temperature, density, weight, and volume.
+- AM.I.J.K13 [K] Force, area, or pressure in a specific application.
+- AM.I.J.R1 [R] Changes in aircraft and engine performance due to density altitude.
+- AM.I.J.R2 [R] Effect a repair can have on a flight surface.
+- AM.I.J.R3 [R] Use of performance/testing data.
+- AM.I.J.R4 [R] Use of related units of measure (e.g., Celsius vs. Fahrenheit).
+- AM.I.J.S1 [S] Convert temperature units (e.g., from Celsius to Fahrenheit).
+- AM.I.J.S2 [S] Determine density altitude.
+- AM.I.J.S3 [S] Determine pressure altitude.
+- AM.I.J.S4 [S] Calculate force, area, or pressure in a specific application.
+- AM.I.J.S5 [S] Demonstrate the mechanical advantage of various types of levers.
+- AM.I.J.S6 [S] Design an inclined plane on paper, indicating the mechanical advantage.
+- AM.I.J.S7 [S] Identify changes in pressure and velocity as a fluid passes through a venturi.
+- AM.I.J.S8 [S] Calculate horsepower.
+
+### AM.I.K — Task K. Inspection Concepts and Techniques
+Seq: 11
+- AM.I.K.K1 [K] Measuring tools, including calipers, micrometers, and gauges.
+- AM.I.K.K2 [K] Calibration and tool accuracy requirements.
+- AM.I.K.K3 [K] Nondestructive Testing (NDT) procedures and methods.
+- AM.I.K.K4 [K] Aircraft inspection programs (e.g., progressive, 100-hour, annual, and other FAA-approved inspections).
+- AM.I.K.K5 [K] Aircraft inspection methods and tools for materials, hardware, and processes.
+- AM.I.K.R1 [R] Demagnetizing a component following a magnetic particle inspection.
+- AM.I.K.R2 [R] Using precision measuring instruments.
+- AM.I.K.R3 [R] Calibration of precision measuring equipment.
+- AM.I.K.R4 [R] Selection of inspection techniques.
+- AM.I.K.R5 [R] Damage prevention to aircraft components and test equipment when using an ohmmeter.
+- AM.I.K.S1 [S] Use Vernier calipers.
+- AM.I.K.S2 [S] Use micrometers.
+- AM.I.K.S3 [S] Use measurement gauges.
+- AM.I.K.S4 [S] Perform a visual inspection.
+- AM.I.K.S5 [S] Perform a dye penetrant inspection.
+- AM.I.K.S6 [S] Inspect aircraft for compliance with an AD.
+- AM.I.K.S7 [S] Identify NDT methods for composite, surface metal, and subsurface metal defects.
+- AM.I.K.S8 [S] Perform a tap test on a composite component.
+
+### AM.I.L — Task L. Human Factors
+Seq: 12
+- AM.I.L.K1 [K] Safety culture and organizational factors.
+- AM.I.L.K2 [K] Human error principles.
+- AM.I.L.K3 [K] Event investigation.
+- AM.I.L.K4 [K] Human performance and limitations.
+- AM.I.L.K5 [K] Physical and social environment.
+- AM.I.L.K6 [K] Communication/reporting of hazards.
+- AM.I.L.K7 [K] Teamwork and leadership.
+- AM.I.L.K8 [K] Professionalism and integrity.
+- AM.I.L.K9 [K] Shift and task turnover.
+- AM.I.L.K10 [K] Conditions/preconditions for unsafe acts.
+- AM.I.L.K11 [K] Types of human errors.
+- AM.I.L.R1 [R] Selective reporting of hazards.
+- AM.I.L.R2 [R] Fatigue management and fitness for duty.
+- AM.I.L.R3 [R] Non-invasive, condition-monitoring technologies.
+- AM.I.L.S1 [S] File a Malfunction or Defect Report.
+- AM.I.L.S2 [S] Brief a shift turnover for continuity of work.
+- AM.I.L.S3 [S] Locate information regarding human factors errors.
+
+## AM.II — Area of Operation II. Airframe
+
+### AM.II.A — Task A. Metallic Structures
+Seq: 13
+- AM.II.A.K1 [K] Inspection/testing of metal structures.
+- AM.II.A.K2 [K] Types of sheet metal defects.
+- AM.II.A.K3 [K] Selection of sheet metal repair materials.
+- AM.II.A.K4 [K] Layout, forming, and drilling of sheet metal components.
+- AM.II.A.K5 [K] Selection of rivets, hardware, and fasteners for a sheet metal repair.
+- AM.II.A.K6 [K] Heat treatment processes for aluminum.
+- AM.II.A.K7 [K] Rivet layout.
+- AM.II.A.K8 [K] Rivet removal and installation methods.
+- AM.II.A.K9 [K] Maintenance safety practices/precautions for sheet metal repairs or fabrications.
+- AM.II.A.K10 [K] Flame welding gases.
+- AM.II.A.K11 [K] Storage/handling of welding gases.
+- AM.II.A.K12 [K] Flame welding practices and techniques.
+- AM.II.A.K13 [K] Inert-gas welding practices and techniques.
+- AM.II.A.K14 [K] Purpose and types of shielding gases.
+- AM.II.A.K15 [K] Types of steel tubing welding repairs.
+- AM.II.A.K16 [K] Procedures for weld repairs.
+- AM.II.A.K17 [K] Types of structures and their characteristics.
+- AM.II.A.R1 [R] Selection of repair materials.
+- AM.II.A.R2 [R] Utilizing maintenance safety practices/precautions for sheet metal structures.
+- AM.II.A.R3 [R] Use of PPE when working with sheet metal structures.
+- AM.II.A.R4 [R] Handling, storage, and use of compressed gas bottles.
+- AM.II.A.R5 [R] Use of electric welding equipment.
+- AM.II.A.S1 [S] Install and remove solid rivets.
+- AM.II.A.S2 [S] Install and remove a blind rivet.
+- AM.II.A.S3 [S] Determine applicability of sheet metal for a repair in a specific application.
+- AM.II.A.S4 [S] Select and install special purpose fasteners.
+- AM.II.A.S5 [S] Design a repair using a manufacturer's structural repair manual.
+- AM.II.A.S6 [S] Prepare and install a patch to repair an aircraft or component.
+- AM.II.A.S7 [S] Make a drawing of a repair, including the number of rivets and size of sheet metal required.
+- AM.II.A.S8 [S] Remove a repair that was installed with rivets.
+- AM.II.A.S9 [S] Trim and form a piece of sheet metal to fit a prepared area.
+- AM.II.A.S10 [S] Fabricate an aluminum part in accordance with a drawing.
+- AM.II.A.S11 [S] Determine a rivet pattern for a specific repair.
+- AM.II.A.S12 [S] Countersink rivet holes in sheet metal.
+- AM.II.A.S13 [S] Perform a repair on a damaged aluminum sheet.
+- AM.II.A.S14 [S] Determine extent of damage and decide if metallic structure is repairable.
+
+### AM.II.B — Task B. Non-Metallic Structures
+Seq: 14
+- AM.II.B.K1 [K] Wood structures, including inspection techniques, tools, and practices for wood structures.
+- AM.II.B.K2 [K] Effects of moisture/humidity on wood and fabric coverings.
+- AM.II.B.K3 [K] Types and general characteristics of wood used in aircraft structures.
+- AM.II.B.K4 [K] Permissible substitutes and other materials used in the construction and repair of wood structures.
+- AM.II.B.K5 [K] Acceptable and unacceptable wood defects.
+- AM.II.B.K6 [K] Wood repair techniques and practices.
+- AM.II.B.K7 [K] Factors used in determining the proper type covering material.
+- AM.II.B.K8 [K] Types of approved aircraft covering material.
+- AM.II.B.K9 [K] Seams commonly used with aircraft covering.
+- AM.II.B.K10 [K] Covering textile terms.
+- AM.II.B.K11 [K] Structure surface preparation.
+- AM.II.B.K12 [K] Covering methods commonly used.
+- AM.II.B.K13 [K] Covering means of attachment.
+- AM.II.B.K14 [K] Areas on aircraft covering most susceptible to deterioration.
+- AM.II.B.K15 [K] Aircraft covering preservation/restoration.
+- AM.II.B.K16 [K] Inspection of aircraft covering.
+- AM.II.B.K17 [K] Covering repair techniques and practices.
+- AM.II.B.K18 [K] Inspection/testing of composite structures.
+- AM.II.B.K19 [K] Types of composite structure defects.
+- AM.II.B.K20 [K] Composite structure fiber, core, and matrix materials.
+- AM.II.B.K21 [K] Composite materials storage practices and shelf life.
+- AM.II.B.K22 [K] Composite repair methods, techniques, fasteners, and practices.
+- AM.II.B.K23 [K] Thermoplastic material inspection/types of defects.
+- AM.II.B.K24 [K] Thermoplastic material storage and handling.
+- AM.II.B.K25 [K] Thermoplastic material installation procedures.
+- AM.II.B.K26 [K] Care and maintenance of windows.
+- AM.II.B.K27 [K] Window temporary and permanent repairs.
+- AM.II.B.K28 [K] Maintenance safety practices/precautions for composite materials/structures, and windows.
+- AM.II.B.K29 [K] Inspecting restraints and upholstery.
+- AM.II.B.R1 [R] Selection of glue (adhesive) or fasteners for aircraft structure.
+- AM.II.B.R2 [R] Composite structure repairs.
+- AM.II.B.R3 [R] Exposure to materials used in composite repair.
+- AM.II.B.R4 [R] Storage of composite materials.
+- AM.II.B.R5 [R] Measuring and mixing of materials associated with composite construction.
+- AM.II.B.R6 [R] Use of materials that are not part of an approved repair system.
+- AM.II.B.R7 [R] Material shelf-life.
+- AM.II.B.S1 [S] Identify appropriate fasteners on composite structures.
+- AM.II.B.S2 [S] Inspect and repair fiberglass.
+- AM.II.B.S3 [S] Inspect composite, plastic, or glass-laminated structures.
+- AM.II.B.S4 [S] Clean and inspect acrylic type windshields.
+- AM.II.B.S5 [S] Locate and explain procedures for a temporary repair to a side window.
+- AM.II.B.S6 [S] Locate and explain the procedures for tying a modified seine knot.
+- AM.II.B.S7 [S] Prepare composite surface for painting.
+- AM.II.B.S8 [S] Perform a tap test on composite material.
+- AM.II.B.S9 [S] Locate and explain repair standard dimensions.
+- AM.II.B.S10 [S] Locate and explain repair procedures for elongated bolt holes.
+- AM.II.B.S11 [S] Determine extent of damage and decide if nonmetallic structure is repairable.
+- AM.II.B.S12 [S] Perform lay up for a repair to a composite panel, including preparation for vacuum bagging, using a manufacturer’s repair manual.
+
+### AM.II.C — Task C. Flight Controls
+Seq: 15
+- AM.II.C.K1 [K] Control cables.
+- AM.II.C.K2 [K] Control cable maintenance.
+- AM.II.C.K3 [K] Cable connectors.
+- AM.II.C.K4 [K] Cable guides.
+- AM.II.C.K5 [K] Control stops.
+- AM.II.C.K6 [K] Push-pull tubes.
+- AM.II.C.K7 [K] Torque tubes.
+- AM.II.C.K8 [K] Bellcranks.
+- AM.II.C.K9 [K] Flutter and flight control balance.
+- AM.II.C.K10 [K] Rigging of aircraft flight controls.
+- AM.II.C.K11 [K] Aircraft flight controls and stabilizer systems.
+- AM.II.C.K12 [K] Other aerodynamic wing features.
+- AM.II.C.K13 [K] Secondary and auxiliary control surfaces.
+- AM.II.C.R1 [R] Use of and interpretation of a cable tension chart.
+- AM.II.C.R2 [R] Rigging aircraft flight controls.
+- AM.II.C.R3 [R] Selection and use of lifting equipment used to move aircraft components into place for assembly.
+- AM.II.C.R4 [R] Maintaining a calibration schedule for cable tension meters and other rigging equipment.
+- AM.II.C.R5 [R] Use and interpretation of cable tensiometers.
+- AM.II.C.S1 [S] Identify fixed-wing aircraft rigging adjustment locations.
+- AM.II.C.S2 [S] Identify control surfaces that provide movement about an aircraft's axes.
+- AM.II.C.S3 [S] Inspect a primary and secondary flight control surface.
+- AM.II.C.S4 [S] Remove and reinstall a primary flight control surface.
+- AM.II.C.S5 [S] Inspect primary control cables.
+- AM.II.C.S6 [S] Adjust and secure a primary flight control cable.
+- AM.II.C.S7 [S] Adjust push-pull flight control systems.
+- AM.II.C.S8 [S] Check the balance of a flight control surface.
+- AM.II.C.S9 [S] Determine allowable axial play limits for a flight control bearing.
+- AM.II.C.S10 [S] Inspect a trim tab for freeplay, travel, and operation.
+- AM.II.C.S11 [S] Balance a control surface.
+- AM.II.C.S12 [S] Fabricate a primary flight control cable.
+- AM.II.C.S13 [S] Locate aircraft flight control travel limits.
+
+### AM.II.D — Task D. Airframe Inspection
+Seq: 16
+- AM.II.D.K1 [K] Inspection requirements under 14 CFR part 91.
+- AM.II.D.K2 [K] Maintenance recordkeeping requirements under 14 CFR part 43.
+- AM.II.D.K3 [K] Requirements for complying with ADs.
+- AM.II.D.K4 [K] Identification of life-limited parts and their replacement interval.
+- AM.II.D.K5 [K] Special inspections.
+- AM.II.D.K6 [K] Use of FAA-approved data.
+- AM.II.D.K7 [K] Compliance with service letters, service bulletins, instructions for continued airworthiness, or ADs.
+- AM.II.D.K8 [K] CFRs applicable to inspection and airworthiness.
+- AM.II.D.K9 [K] Corrosion types and identification.
+- AM.II.D.R1 [R] Interpretation of inspection instructions, which can lead to over or under maintenance being performed.
+- AM.II.D.R2 [R] Visual inspection and where to apply it.
+- AM.II.D.R3 [R] Performing radiographic inspections.
+- AM.II.D.R4 [R] Selection and use of checklists and other maintenance publications.
+- AM.II.D.R5 [R] Maintenance record documentation.
+- AM.II.D.S1 [S] Perform an airframe inspection, including a records check.
+- AM.II.D.S2 [S] Perform a portion of a 100-hour inspection in accordance with 14 CFR part 43.
+- AM.II.D.S3 [S] Enter results of a 100-hour inspection in a maintenance record.
+- AM.II.D.S4 [S] Determine compliance with a specific AD.
+- AM.II.D.S5 [S] Provide a checklist for conducting a 100-hour inspection.
+- AM.II.D.S6 [S] Determine if any additional inspections are required during a particular 100-hour inspection; (i.e., 300-hour filter replacement).
+- AM.II.D.S7 [S] Inspect seat and seatbelt, including TSO markings.
+
+### AM.II.E — Task E. Landing Gear Systems
+Seq: 17
+- AM.II.E.K1 [K] Fixed and retractable landing gear systems.
+- AM.II.E.K2 [K] Fixed and retractable landing gear components.
+- AM.II.E.K3 [K] Landing gear strut servicing/lubrication.
+- AM.II.E.K4 [K] Inspection of bungee and spring steel landing gear systems.
+- AM.II.E.K5 [K] Steering systems.
+- AM.II.E.K6 [K] Landing gear position and warning system inspection, check, and servicing.
+- AM.II.E.K7 [K] Brake assembly servicing and inspection.
+- AM.II.E.K8 [K] Anti-skid system components and operation.
+- AM.II.E.K9 [K] Wheel, brake, and tire construction.
+- AM.II.E.K10 [K] Tire storage, care, and servicing.
+- AM.II.E.K11 [K] Landing gear and tire and wheel safety and inspection.
+- AM.II.E.K12 [K] Brake actuating systems.
+- AM.II.E.K13 [K] Alternative landing gear systems (e.g., skis, floats).
+- AM.II.E.R1 [R] Landing gear and tire and wheel practices/precautions.
+- AM.II.E.R2 [R] Use of aircraft jacks.
+- AM.II.E.R3 [R] High pressure fluids and gases.
+- AM.II.E.R4 [R] Storage and handling of hydraulic fluids.
+- AM.II.E.R5 [R] High pressure strut or system disassembly.
+- AM.II.E.R6 [R] Operation of retractable landing gear systems around personnel.
+- AM.II.E.S1 [S] Inspect and service landing gear.
+- AM.II.E.S2 [S] Inspect, check, and service an anti-skid system.
+- AM.II.E.S3 [S] Locate and explain procedures for checking operation of an anti-skid warning system.
+- AM.II.E.S4 [S] Locate and explain troubleshooting procedures for an anti-skid system.
+- AM.II.E.S5 [S] Jack aircraft.
+- AM.II.E.S6 [S] Troubleshoot a landing gear retraction check.
+- AM.II.E.S7 [S] Inspect wheels, brakes, bearings, and tires.
+- AM.II.E.S8 [S] Remove and replace brake lining(s).
+- AM.II.E.S9 [S] Service landing gear air/oil shock strut.
+- AM.II.E.S10 [S] Bleed air from a hydraulic brake system.
+- AM.II.E.S11 [S] Troubleshoot hydraulic brake systems.
+- AM.II.E.S12 [S] Remove, inspect, and install a wheel brake assembly.
+- AM.II.E.S13 [S] Inspect a tire for defects.
+- AM.II.E.S14 [S] Locate tire storage practices.
+- AM.II.E.S15 [S] Replace air/oil shock strut air valve.
+- AM.II.E.S16 [S] Troubleshoot an air/oil shock strut.
+- AM.II.E.S17 [S] Service a nose-wheel shimmy damper.
+- AM.II.E.S18 [S] Inspect nose-wheel steering system for proper adjustment.
+- AM.II.E.S19 [S] Locate and explain the process for checking landing gear alignment.
+- AM.II.E.S20 [S] Replace master brake cylinder packing seals.
+- AM.II.E.S21 [S] Troubleshoot aircraft steering system.
+- AM.II.E.S22 [S] Identify landing gear position and warning system components.
+- AM.II.E.S23 [S] Troubleshoot landing gear position and warning systems.
+- AM.II.E.S24 [S] Inspect and repair landing gear position indicating system.
+- AM.II.E.S25 [S] Adjust the operation of a landing gear warning system.
+- AM.II.E.S26 [S] Remove, install, and adjust a landing gear down-lock switch.
+- AM.II.E.S27 [S] Inspect a brake for serviceability.
+- AM.II.E.S28 [S] Troubleshoot nose-wheel shimmy.
+- AM.II.E.S29 [S] Inspect tube landing gear for damage.
+
+### AM.II.F — Task F. Hydraulic and Pneumatic Systems
+Seq: 18
+- AM.II.F.K1 [K] Hydraulic system components and fluids.
+- AM.II.F.K2 [K] Hydraulic system operation.
+- AM.II.F.K3 [K] Hydraulic system servicing requirements.
+- AM.II.F.K4 [K] Hydraulic system inspection, check, servicing, and troubleshooting.
+- AM.II.F.K5 [K] Pneumatic system types and components.
+- AM.II.F.K6 [K] Pneumatic system servicing requirements.
+- AM.II.F.K7 [K] Servicing, function, and operation of accumulators.
+- AM.II.F.K8 [K] Types of hydraulic/pneumatic seals and fluid/seal compatibility.
+- AM.II.F.K9 [K] Hoses, lines, and fittings.
+- AM.II.F.K10 [K] Pressure regulators, restrictors, and valves.
+- AM.II.F.K11 [K] Filter maintenance procedures.
+- AM.II.F.R1 [R] Relieving system pressure prior to system servicing or disassembly.
+- AM.II.F.R2 [R] High pressure gases and fluids.
+- AM.II.F.R3 [R] Storage and handling of hydraulic fluids.
+- AM.II.F.R4 [R] Cross-contamination of hydraulic fluids.
+- AM.II.F.R5 [R] Compatibility between hydraulic seals and hydraulic fluids.
+- AM.II.F.S1 [S] Identify different types of hydraulic fluids.
+- AM.II.F.S2 [S] Identify different packing seals.
+- AM.II.F.S3 [S] Install seals and backup rings in a hydraulic component.
+- AM.II.F.S4 [S] Remove and install a selector valve.
+- AM.II.F.S5 [S] Check a pressure regulator and adjust as necessary.
+- AM.II.F.S6 [S] Remove, clean, inspect, and install a hydraulic system filter.
+- AM.II.F.S7 [S] Service a hydraulic system accumulator.
+- AM.II.F.S8 [S] Service a hydraulic system reservoir.
+- AM.II.F.S9 [S] Remove, install, and perform an operational check of a hydraulic pump.
+- AM.II.F.S10 [S] Locate procedures for checking pneumatic/bleed air overheat warning systems.
+- AM.II.F.S11 [S] Purge air from a hydraulic system.
+- AM.II.F.S12 [S] Remove and install a system pressure relief valve.
+- AM.II.F.S13 [S] Inspect a hydraulic or pneumatic system for leaks.
+- AM.II.F.S14 [S] Troubleshoot a hydraulic or pneumatic system for leaks.
+- AM.II.F.S15 [S] Locate and explain hydraulic fluid servicing instructions and identify/select fluid for a given aircraft.
+- AM.II.F.S16 [S] Locate installation procedures for a seal, backup ring, or gasket.
+
+### AM.II.G — Task G. Environmental Systems
+Seq: 19
+- AM.II.G.K1 [K] Pressurization systems.
+- AM.II.G.K2 [K] Bleed air heating.
+- AM.II.G.K3 [K] Aircraft instrument cooling.
+- AM.II.G.K4 [K] Exhaust heat exchanger and system component(s) function, operation, and inspection procedures.
+- AM.II.G.K5 [K] Combustion heater and system component(s) function, operation, and inspection procedures.
+- AM.II.G.K6 [K] Vapor-cycle system and system component(s) operation, servicing, and inspection procedures.
+- AM.II.G.K7 [K] Air-cycle system and system component(s) operation and inspection procedures.
+- AM.II.G.K8 [K] Cabin pressurization and system component(s) operation and inspection procedures.
+- AM.II.G.K9 [K] Types of oxygen systems and oxygen system component(s) operation (e.g., chemical generator, pressure cylinder).
+- AM.II.G.K10 [K] Oxygen system maintenance and inspection procedures.
+- AM.II.G.R1 [R] Oxygen system maintenance.
+- AM.II.G.R2 [R] Recovery of vapor-cycle refrigerant.
+- AM.II.G.R3 [R] Handling or performing maintenance on, chemical oxygen generating systems.
+- AM.II.G.R4 [R] Storage, handling, and use of compressed gas cylinder and high pressure systems.
+- AM.II.G.R5 [R] Manufacturer's recommended servicing procedures, including refrigerant types.
+- AM.II.G.R6 [R] Maintenance of combustion heaters.
+- AM.II.G.S1 [S] Inspect an oxygen system.
+- AM.II.G.S2 [S] Purge an oxygen system prior to servicing.
+- AM.II.G.S3 [S] Service an oxygen system.
+- AM.II.G.S4 [S] Clean and inspect a pilot emergency oxygen mask and supply hoses.
+- AM.II.G.S5 [S] Inspect an oxygen system pressure regulator.
+- AM.II.G.S6 [S] Inspect an oxygen system cylinder for serviceability.
+- AM.II.G.S7 [S] Inspect a chemical oxygen generator for serviceability and safe handling.
+- AM.II.G.S8 [S] Locate the procedures to troubleshoot a combustion heater.
+- AM.II.G.S9 [S] Locate the procedures for servicing a refrigerant (vapor-cycle) system.
+- AM.II.G.S10 [S] Inspect a combustion heater fuel system for leaks.
+- AM.II.G.S11 [S] Locate the troubleshooting procedures for an air-cycle system.
+- AM.II.G.S12 [S] Troubleshoot an air-cycle air conditioning system.
+- AM.II.G.S13 [S] Inspect a cabin heater system equipped with an exhaust heat exchanger for cracks.
+- AM.II.G.S14 [S] Clean and inspect an outflow valve for a pressurization system.
+- AM.II.G.S15 [S] Locate troubleshooting procedures for a pressurization system.
+
+### AM.II.H — Task H. Aircraft Instrument Systems
+Seq: 20
+- AM.II.H.K1 [K] Annunciator indicating systems and the meaning of warning, caution, and advisory lights.
+- AM.II.H.K2 [K] Magnetic compass inspection and operation.
+- AM.II.H.K3 [K] Magnetic compass swinging procedures.
+- AM.II.H.K4 [K] Pressure indicating instruments.
+- AM.II.H.K5 [K] Temperature indicating instruments.
+- AM.II.H.K6 [K] Position indication sensors and instruments.
+- AM.II.H.K7 [K] Gyroscopic instruments.
+- AM.II.H.K8 [K] Direction indicating instruments.
+- AM.II.H.K9 [K] Instrument vacuum and pneumatic systems.
+- AM.II.H.K10 [K] Pitot-static system.
+- AM.II.H.K11 [K] Fuel quantity indicating systems.
+- AM.II.H.K12 [K] Instrument range markings.
+- AM.II.H.K13 [K] Electronic displays.
+- AM.II.H.K14 [K] Electrostatic sensitive devices.
+- AM.II.H.K15 [K] Built-in test equipment.
+- AM.II.H.K16 [K] Electronic flight instrument system.
+- AM.II.H.K17 [K] Engine indication and crew alerting system.
+- AM.II.H.K18 [K] Head-up displays (HUDs).
+- AM.II.H.K19 [K] 14 CFR parts 43 and 91 requirements for static system leak checks.
+- AM.II.H.K20 [K] Instrument limitations, conditions, and characteristics.
+- AM.II.H.K21 [K] Angle of attack and stall warning systems.
+- AM.II.H.K22 [K] Takeoff and landing gear configuration warning systems.
+- AM.II.H.K23 [K] Aircraft bonding and protection.
+- AM.II.H.K24 [K] Instrument or instrument panel removal and installation.
+- AM.II.H.R1 [R] Use of pressurized air and water during maintenance or cleaning of aircraft instrument systems.
+- AM.II.H.R2 [R] Actions in response to a reported intermittent warning or caution annunciator light illumination.
+- AM.II.H.R3 [R] Performing maintenance on equipment identified as electrostatic-sensitive.
+- AM.II.H.R4 [R] Handling of mechanical gyros or instruments containing mechanical gyros.
+- AM.II.H.R5 [R] Performing a pitot/static system test.
+- AM.II.H.S1 [S] Perform a static system leak test.
+- AM.II.H.S2 [S] Remove and install an instrument.
+- AM.II.H.S3 [S] Install range marks on an instrument glass.
+- AM.II.H.S4 [S] Determine barometric pressure using an altimeter.
+- AM.II.H.S5 [S] Check for proper range markings on an instrument.
+- AM.II.H.S6 [S] Inspect a magnetic compass.
+- AM.II.H.S7 [S] Locate the procedures for troubleshooting a vacuum-operated instrument system.
+- AM.II.H.S8 [S] Select proper altimeter for installation on a given aircraft.
+- AM.II.H.S9 [S] Identify exhaust gas temperature system components.
+- AM.II.H.S10 [S] Inspect a vacuum system filter for serviceability.
+- AM.II.H.S11 [S] Adjust gyro/instrument air pressure/vacuum.
+- AM.II.H.S12 [S] Inspect an aircraft's alternate air (static) source.
+- AM.II.H.S13 [S] Locate and explain the adjustment procedures for a stall warning system.
+- AM.II.H.S14 [S] Inspect outside air temperature gauge for condition and operation.
+
+### AM.II.I — Task I. Communication and Navigation Systems
+Seq: 21
+- AM.II.I.K1 [K] Radio operating principles.
+- AM.II.I.K2 [K] Radio components.
+- AM.II.I.K3 [K] Antenna, static discharge wicks, and avionics identification, inspection, and mounting requirements.
+- AM.II.I.K4 [K] Interphone and intercom systems.
+- AM.II.I.K5 [K] Very high frequency (VHF), high frequency (HF), and SATCOM systems.
+- AM.II.I.K6 [K] Aircraft Communication Addressing and Reporting System (ACARS) theory, components, and operation.
+- AM.II.I.K7 [K] Emergency locator transmitter (ELT).
+- AM.II.I.K8 [K] Automatic direction finder (ADF).
+- AM.II.I.K9 [K] VHF omnidirectional range (VOR) theory, components, and operation.
+- AM.II.I.K10 [K] Distance measuring equipment (DME) theory, components, and operation.
+- AM.II.I.K11 [K] Instrument landing system (ILS) theory, components, and operation.
+- AM.II.I.K12 [K] Global positioning system (GPS) theory, components, and operation.
+- AM.II.I.K13 [K] Traffic collision avoidance system (TCAS), theory, components, and operation.
+- AM.II.I.K14 [K] Weather radar.
+- AM.II.I.K15 [K] Ground proximity warning system (GPWS) theory, components, and operation.
+- AM.II.I.K16 [K] Autopilot theory, components, and operation.
+- AM.II.I.K17 [K] Auto-throttle theory, components, and operation.
+- AM.II.I.K18 [K] Stability augmentation systems (SAS) (Rotorcraft).
+- AM.II.I.K19 [K] Radio altimeter (RA) theory, components, and operation.
+- AM.II.I.K20 [K] Automatic Dependent Surveillance-Broadcast (ADS-B) theory, components, and operation.
+- AM.II.I.K21 [K] Transponder/encoder system.
+- AM.II.I.R1 [R] ELT testing procedures.
+- AM.II.I.R2 [R] Performing maintenance on high power/high frequency systems (e.g., weather radar and SATCOM).
+- AM.II.I.R3 [R] Wire harness routing.
+- AM.II.I.R4 [R] Mounting antennas.
+- AM.II.I.R5 [R] Electro-static discharge.
+- AM.II.I.R6 [R] Working around live electrical systems.
+- AM.II.I.S1 [S] Make a list of required placards for communication and navigation avionic equipment.
+- AM.II.I.S2 [S] Locate and explain autopilot inspection procedures.
+- AM.II.I.S3 [S] List autopilot major components.
+- AM.II.I.S4 [S] Locate and identify navigation and communication antennas.
+- AM.II.I.S5 [S] Check VHF communications for operation.
+- AM.II.I.S6 [S] Inspect a coaxial cable installation for security.
+- AM.II.I.S7 [S] Check an emergency locator transmitter for operation.
+- AM.II.I.S8 [S] Inspect ELT batteries for expiration date and locate proper testing procedures.
+- AM.II.I.S9 [S] Inspect electronic equipment mounting base for security and condition.
+- AM.II.I.S10 [S] Inspect electronic equipment shock mount bonding jumpers for resistance.
+- AM.II.I.S11 [S] Inspect static discharge wicks for security and resistance.
+- AM.II.I.S12 [S] Inspect a radio installation for security.
+- AM.II.I.S13 [S] Locate and explain the installation procedures for antennas, including mounting and coaxial connections.
+
+### AM.II.J — Task J. Aircraft Fuel Systems
+Seq: 22
+- AM.II.J.K1 [K] Fuel system types.
+- AM.II.J.K2 [K] Fuel system components, including filters and selector valves.
+- AM.II.J.K3 [K] Aircraft fuel tanks/cells
+- AM.II.J.K4 [K] Fuel flow.
+- AM.II.J.K5 [K] Fuel transfer, fueling, and defueling.
+- AM.II.J.K6 [K] Fuel jettisoning/dump systems.
+- AM.II.J.K7 [K] Characteristics of fuel types.
+- AM.II.J.K8 [K] Fuel system maintenance and inspection.
+- AM.II.J.K9 [K] Fuel quantity indication.
+- AM.II.J.R1 [R] Fuel system maintenance.
+- AM.II.J.R2 [R] Fuel system contamination.
+- AM.II.J.R3 [R] Fuel spills.
+- AM.II.J.R4 [R] Fuel system maintenance requiring fuel tank entry.
+- AM.II.J.R5 [R] Defueling aircraft.
+- AM.II.J.S1 [S] Inspect, check, troubleshoot, or repair a fuel system.
+- AM.II.J.S2 [S] Inspect a metal, bladder, or integral fuel tank.
+- AM.II.J.S3 [S] Troubleshoot and repair aircraft fuel system.
+- AM.II.J.S4 [S] Inspect a fuel selector valve.
+- AM.II.J.S5 [S] Inspect and check manually-operated fuel valves for proper operation and leaks.
+- AM.II.J.S6 [S] Troubleshoot a fuel valve problem.
+- AM.II.J.S7 [S] Drain fuel system sump(s).
+- AM.II.J.S8 [S] Service a fuel system strainer.
+- AM.II.J.S9 [S] Inspect a fuel quantity indicating system.
+- AM.II.J.S10 [S] Locate fuel system operating instructions.
+- AM.II.J.S11 [S] Locate fuel system inspection procedures.
+- AM.II.J.S12 [S] Locate fuel system crossfeed procedures.
+- AM.II.J.S13 [S] Locate fuel system required placards.
+- AM.II.J.S14 [S] Locate fuel system defueling procedures.
+- AM.II.J.S15 [S] Troubleshoot fuel pressure warning system.
+- AM.II.J.S16 [S] Locate troubleshooting procedures for fuel temperature systems.
+- AM.II.J.S17 [S] Remove and install a fuel quantity transmitter.
+- AM.II.J.S18 [S] Troubleshoot fuel quantity indicating system.
+
+### AM.II.K — Task K. Aircraft Electrical Systems
+Seq: 23
+- AM.II.K.K1 [K] Generators, DC generation systems, and DC power distribution systems.
+- AM.II.K.K2 [K] Alternators, AC generation systems, and AC power distribution systems.
+- AM.II.K.K3 [K] Starter generators.
+- AM.II.K.K4 [K] constant speed drive (CSD) and integrated drive generator (IDG) systems and components.
+- AM.II.K.K5 [K] Voltage regulators and over-volt and overcurrent protection.
+- AM.II.K.K6 [K] Inverter systems.
+- AM.II.K.K7 [K] Aircraft wiring sizes, types, selection, installation and circuit protection devices.
+- AM.II.K.K8 [K] Derating factors in switch selection.
+- AM.II.K.K9 [K] Aircraft wiring shielding.
+- AM.II.K.K10 [K] Aircraft lightning protection.
+- AM.II.K.K11 [K] Instrument or instrument panel removal and installation.
+- AM.II.K.K12 [K] Aircraft lighting systems.
+- AM.II.K.K13 [K] Electrical system troubleshooting.
+- AM.II.K.K14 [K] Soldering preparation, types of solder, and flux usage.
+- AM.II.K.K15 [K] Aircraft electrical connectors, splices, terminals, and switches.
+- AM.II.K.K16 [K] Electrical system measurement, adjustment, and testing.
+- AM.II.K.K17 [K] Aircraft battery troubleshooting and maintenance.
+- AM.II.K.R1 [R] Testing/troubleshooting electrical systems or components.
+- AM.II.K.R2 [R] Connecting or disconnecting external power.
+- AM.II.K.R3 [R] Maintenance on energized circuits/systems.
+- AM.II.K.R4 [R] Maintenance in areas containing aircraft wiring.
+- AM.II.K.R5 [R] Routing and securing wires and wire bundles.
+- AM.II.K.R6 [R] Selecting the size of wire in an electrical circuit.
+- AM.II.K.R7 [R] Selection or installation of wire terminals.
+- AM.II.K.R8 [R] Effects of soldering.
+- AM.II.K.R9 [R] Soldering practices.
+- AM.II.K.S1 [S] Inspect aircraft wiring to verify installation and routing.
+- AM.II.K.S2 [S] Perform wire terminating and splicing.
+- AM.II.K.S3 [S] Assemble an aircraft electrical connector.
+- AM.II.K.S4 [S] Use a wiring circuit diagram to identify components.
+- AM.II.K.S5 [S] Solder aircraft wiring.
+- AM.II.K.S6 [S] Troubleshoot an airframe electrical circuit.
+- AM.II.K.S7 [S] Install airframe electrical wiring, switches, or protective devices.
+- AM.II.K.S8 [S] Secure wire bundles.
+- AM.II.K.S9 [S] Determine an electrical load in a given aircraft system.
+- AM.II.K.S10 [S] Install bonding jumpers.
+- AM.II.K.S11 [S] Check output voltage of a DC generator.
+- AM.II.K.S12 [S] Check the resistance of an electrical system component.
+- AM.II.K.S13 [S] Inspect generator brush serviceability and brush spring tension.
+- AM.II.K.S14 [S] Inspect and check anti-collision, position, and landing lights for proper operation.
+- AM.II.K.S15 [S] Inspect components in an electrical system.
+- AM.II.K.S16 [S] Troubleshoot a DC electrical system supplied by an AC electrical system.
+- AM.II.K.S17 [S] Identify components in an electrical schematic where AC is rectified to a DC voltage.
+- AM.II.K.S18 [S] Perform a continuity test to verify the condition of a conductor.
+- AM.II.K.S19 [S] Perform a test on a conductor for a short to ground.
+- AM.II.K.S20 [S] Perform a test on a conductor for a short to other conductors.
+
+### AM.II.L — Task L. Ice and Rain Control Systems
+Seq: 24
+- AM.II.L.K1 [K] Aircraft icing causes/effects.
+- AM.II.L.K2 [K] Ice detection systems.
+- AM.II.L.K3 [K] Aircraft and powerplant anti-ice systems and components.
+- AM.II.L.K4 [K] De-ice systems and components.
+- AM.II.L.K5 [K] Wiper blade, chemical, and pneumatic bleed air rain control systems.
+- AM.II.L.K6 [K] Anti-icing and de-icing system maintenance.
+- AM.II.L.K7 [K] Environmental conditions that degrade vision.
+- AM.II.L.R1 [R] System testing or maintenance.
+- AM.II.L.R2 [R] Storage and handling of deicing fluids.
+- AM.II.L.R3 [R] Selection and use of cleaning materials for heated windshields.
+- AM.II.L.S1 [S] Inspect and operationally check pitot-static anti-ice system.
+- AM.II.L.S2 [S] Inspect and operationally check deicer boot.
+- AM.II.L.S3 [S] Clean a pneumatic deicer boot.
+- AM.II.L.S4 [S] Troubleshoot an electrically-heated pitot system.
+- AM.II.L.S5 [S] Inspect thermal anti-ice systems.
+- AM.II.L.S6 [S] Inspect and operationally check an electrically-heated windshield.
+- AM.II.L.S7 [S] Locate and explain the procedures for inspecting an electrically-operated windshield wiper system.
+- AM.II.L.S8 [S] Locate and explain the procedures for replacing blades on a windshield wiper system.
+- AM.II.L.S9 [S] Locate and explain the procedures for inspecting a pneumatic rain removal system.
+
+### AM.II.M — Task M. Airframe Fire Protection Systems
+Seq: 25
+- AM.II.M.K1 [K] Types of fires and aircraft fire zones.
+- AM.II.M.K2 [K] Overheat and fire detection and warning systems.
+- AM.II.M.K3 [K] Overheat and fire detection system maintenance and inspection.
+- AM.II.M.K4 [K] Smoke and carbon monoxide detection systems.
+- AM.II.M.K5 [K] Fire extinguishing agents.
+- AM.II.M.K6 [K] Types of fire extinguishing systems.
+- AM.II.M.K7 [K] Fire extinguishing system maintenance and inspection requirements.
+- AM.II.M.R1 [R] Maintenance on circuits associated with fire bottle squibs.
+- AM.II.M.R2 [R] Use of PPEs when working on or testing fire extinguishing systems.
+- AM.II.M.R3 [R] Fire extinguishing agents.
+- AM.II.M.S1 [S] Troubleshoot an aircraft fire detection or extinguishing system.
+- AM.II.M.S2 [S] Determine proper container pressure for an installed fire extinguisher system.
+- AM.II.M.S3 [S] Identify maintenance procedures for fire detection and extinguishing system(s) and system component(s).
+- AM.II.M.S4 [S] Inspect a smoke and toxic gas detection system.
+- AM.II.M.S5 [S] Inspect a carbon monoxide detector.
+- AM.II.M.S6 [S] Locate and explain the procedures for checking a smoke detection system.
+- AM.II.M.S7 [S] Locate and explain the procedures for inspecting an overheat detection system.
+- AM.II.M.S8 [S] Inspect fire protection system cylinders and check for hydrostatic test date.
+- AM.II.M.S9 [S] Inspect fire detection/protection system.
+- AM.II.M.S10 [S] Perform operational check of fire detection/protection system.
+- AM.II.M.S11 [S] Inspect fire extinguishing agent bottle discharge cartridge.
+- AM.II.M.S12 [S] Inspect a continuous-loop type fire detection system.
+
+### AM.II.N — Task N. Rotorcraft Fundamentals
+Seq: 26
+- AM.II.N.K1 [K] Rotorcraft aerodynamics.
+- AM.II.N.K2 [K] Flight controls.
+- AM.II.N.K3 [K] Transmissions.
+- AM.II.N.K4 [K] Rigging requirements for rotary wing aircraft.
+- AM.II.N.K5 [K] Design, type, and operation of rotor systems.
+- AM.II.N.K6 [K] Helicopter skid shoe and tube inspection.
+- AM.II.N.K7 [K] Rotor blade functions and construction.
+- AM.II.N.K8 [K] Rotor vibrations, track, and balance.
+- AM.II.N.K9 [K] Drive system vibrations and inspection.
+- AM.II.N.R1 [R] Working around helicopter blades during ground operations.
+- AM.II.N.R2 [R] Ground-handling procedures.
+- AM.II.N.R3 [R] Ground operations and functional tests.
+- AM.II.N.R4 [R] Maintenance and inspection of rotorcraft systems and components.
+- AM.II.N.S1 [S] Locate components of a helicopter rotor system.
+- AM.II.N.S2 [S] Locate helicopter rotor blade track and balance procedures.
+- AM.II.N.S3 [S] Locate and explain procedures needed to rig helicopter controls.
+- AM.II.N.S4 [S] Locate and explain procedures to track and balance a rotor system.
+
+### AM.II.O — Task O. Water and Waste Systems
+Seq: 27
+- AM.II.O.K1 [K] Potable water system components and operation.
+- AM.II.O.K2 [K] Lavatory waste system components and operation.
+- AM.II.O.K3 [K] Inspection and servicing requirements for water and waste systems.
+- AM.II.O.R1 [R] Servicing lavatory waste systems, including use of safety equipment.
+- AM.II.O.S1 [S] Locate and explain the procedures for servicing a lavatory waste system.
+- AM.II.O.S2 [S] Locate and explain the procedures for servicing a potable water system.
+
+## AM.III — Area of Operation III. Powerplant
+
+### AM.III.A — Task A. Reciprocating Engines
+Seq: 28
+- AM.III.A.K1 [K] Types of reciprocating engines.
+- AM.III.A.K2 [K] Reciprocating engine operating principles/theory of operation.
+- AM.III.A.K3 [K] Internal combustion engine operating principles/theory of operation.
+- AM.III.A.K4 [K] Horizontally-opposed engine construction and internal components.
+- AM.III.A.K5 [K] Radial engine construction and internal components.
+- AM.III.A.K6 [K] Storage and preservation.
+- AM.III.A.K7 [K] Reciprocating engine performance (e.g., PLANK, SFC).
+- AM.III.A.K8 [K] Reciprocating engine maintenance and inspection.
+- AM.III.A.K9 [K] Reciprocating engine ground operations.
+- AM.III.A.K10 [K] Diesel engine operating principles/theory of operation.
+- AM.III.A.R1 [R] Maintenance that requires moving the propeller.
+- AM.III.A.R2 [R] Preparation for and ground operation of a reciprocating engine.
+- AM.III.A.R3 [R] Actions in the event of a reciprocating engine fire.
+- AM.III.A.R4 [R] Use of other than manufacturer's procedures during maintenance.
+- AM.III.A.S1 [S] Perform a cylinder assembly inspection.
+- AM.III.A.S2 [S] Operate and troubleshoot a reciprocating engine.
+- AM.III.A.S3 [S] Install piston and knuckle/wrist pin(s).
+- AM.III.A.S4 [S] Identify the parts of a cylinder.
+- AM.III.A.S5 [S] Identify the parts of a crankshaft.
+- AM.III.A.S6 [S] Identify and inspect various types of bearings.
+- AM.III.A.S7 [S] Inspect and rig cable and push-pull engine controls.
+- AM.III.A.S8 [S] Locate top dead-center position of number one cylinder.
+- AM.III.A.S9 [S] Install a cylinder on a horizontally-opposed engine.
+
+### AM.III.B — Task B. Turbine Engines
+Seq: 29
+- AM.III.B.K1 [K] Turbine engine operating principles/theory of operation.
+- AM.III.B.K2 [K] Types of turbine engines.
+- AM.III.B.K3 [K] Turbine engine construction and internal components.
+- AM.III.B.K4 [K] Turbine engine performance and monitoring.
+- AM.III.B.K5 [K] Turbine engine troubleshooting, maintenance, and inspection procedures.
+- AM.III.B.K6 [K] Procedures required after the installation of a turbine engine.
+- AM.III.B.K7 [K] Causes for turbine engine performance loss.
+- AM.III.B.K8 [K] Bleed air systems.
+- AM.III.B.K9 [K] Storage and preservation.
+- AM.III.B.K10 [K] Auxiliary power unit(s).
+- AM.III.B.K11 [K] Turbine engine adjustment and testing.
+- AM.III.B.R1 [R] Operation of a turbine engine.
+- AM.III.B.R2 [R] Performing maintenance on a turbine engine.
+- AM.III.B.R3 [R] Actions in the event of a turbine engine fire.
+- AM.III.B.R4 [R] Foreign object damage.
+- AM.III.B.S1 [S] Identify different turbine compressors.
+- AM.III.B.S2 [S] Identify different types of turbine engine blades.
+- AM.III.B.S3 [S] Identify components of turbine engines.
+- AM.III.B.S4 [S] Map airflow direction and pressure changes in turbine engines.
+- AM.III.B.S5 [S] Remove and install a fuel nozzle in a turbine engine.
+- AM.III.B.S6 [S] Inspect a combustion liner.
+- AM.III.B.S7 [S] Locate the procedures for the adjustment of a fuel control unit.
+- AM.III.B.S8 [S] Perform turbine engine inlet guide vane and compressor blade inspection.
+- AM.III.B.S9 [S] Locate the installation or removal procedures for a turbine engine.
+- AM.III.B.S10 [S] Locate and explain the procedure for trimming a turbine engine.
+- AM.III.B.S11 [S] Identify damaged turbine engine blades.
+- AM.III.B.S12 [S] Identify causes for turbine engine performance loss.
+- AM.III.B.S13 [S] Inspect the first two stages of a turbine fan or compressor for foreign object damage.
+
+### AM.III.C — Task C. Engine Inspection
+Seq: 30
+- AM.III.C.K1 [K] Inspection requirements under 14 CFR part 43 and 14 CFR part 91.
+- AM.III.C.K2 [K] Identification of life-limited parts and their replacement interval.
+- AM.III.C.K3 [K] Special inspections.
+- AM.III.C.K4 [K] Use of FAA-approved data.
+- AM.III.C.K5 [K] Compliance with service letters, service bulletins, instructions for continued airworthiness, ADs, or TCDSs.
+- AM.III.C.K6 [K] Maintenance recordkeeping requirements under 14 CFR part 43.
+- AM.III.C.K7 [K] Engine component inspection, checking, and servicing.
+- AM.III.C.K8 [K] Engine mounts, mounting hardware, and the inspection and checking of each.
+- AM.III.C.R1 [R] A compression test on a reciprocating engine.
+- AM.III.C.R2 [R] Maintenance on an operating reciprocating engine.
+- AM.III.C.R3 [R] Maintenance on an operating turbine engine.
+- AM.III.C.S1 [S] Perform a compression check on a cylinder.
+- AM.III.C.S2 [S] Evaluate powerplant for compliance with FAA-approved or manufacturer data.
+- AM.III.C.S3 [S] Perform a powerplant records inspection.
+- AM.III.C.S4 [S] Inspect for compliance with applicable ADs.
+- AM.III.C.S5 [S] Determine engine installation eligibility.
+- AM.III.C.S6 [S] Determine compliance with engine specifications, TCDS, or engine listings.
+- AM.III.C.S7 [S] Perform a portion of a required inspection on an engine.
+- AM.III.C.S8 [S] Check engine controls for proper operation and adjustment.
+- AM.III.C.S9 [S] Inspect an engine for leaks after performing maintenance.
+- AM.III.C.S10 [S] Inspect an aircraft engine accessory for serviceability.
+- AM.III.C.S11 [S] Inspect engine records for time or cycles on life-limited parts.
+- AM.III.C.S12 [S] Perform an engine start and inspect engine operational parameters.
+- AM.III.C.S13 [S] Perform a portion of a 100-hour inspection on an engine in accordance with part 43.
+- AM.III.C.S14 [S] Inspect an engine mount to determine serviceability.
+
+### AM.III.D — Task D. Engine Instrument Systems
+Seq: 31
+- AM.III.D.K1 [K] Fuel flow.
+- AM.III.D.K2 [K] Temperature (e.g., exhaust gas, oil, oil cylinder head, turbine inlet).
+- AM.III.D.K3 [K] Engine speed indicating systems.
+- AM.III.D.K4 [K] Pressure (e.g., air, fuel, manifold, oil).
+- AM.III.D.K5 [K] Annunciator indicating systems (e.g., warning, caution, and advisory lights).
+- AM.III.D.K6 [K] Torquemeters.
+- AM.III.D.K7 [K] Engine pressure ratio (EPR).
+- AM.III.D.K8 [K] Engine indicating and crew alerting system (EICAS).
+- AM.III.D.K9 [K] Digital engine control module (e.g., full authority digital engine controls (FADEC)).
+- AM.III.D.K10 [K] Electronic centralized aircraft monitor (ECAM).
+- AM.III.D.K11 [K] Engine instrument range markings and instrument conditions.
+- AM.III.D.R1 [R] Maintenance damage to the instrument or indicating system.
+- AM.III.D.R2 [R] Engine instrument calibration or instrument error.
+- AM.III.D.S1 [S] Troubleshoot an engine oil temperature/pressure instrument system.
+- AM.III.D.S2 [S] Troubleshoot a low fuel pressure indicating system.
+- AM.III.D.S3 [S] Remove, inspect, and install a fuel-flow transmitter.
+- AM.III.D.S4 [S] Remove, inspect, and install fuel-flow gauge.
+- AM.III.D.S5 [S] Identify components of an electric tachometer system.
+- AM.III.D.S6 [S] Check fuel-flow transmitter power supply.
+- AM.III.D.S7 [S] Inspect tachometer markings for accuracy.
+- AM.III.D.S8 [S] Perform resistance measurements of thermocouple indication system.
+- AM.III.D.S9 [S] Remove, inspect, and install turbine engine exhaust gas temperature (EGT) component.
+- AM.III.D.S10 [S] Locate procedures for troubleshooting a turbine EPR system.
+- AM.III.D.S11 [S] Troubleshoot a tachometer system.
+- AM.III.D.S12 [S] Replace a cylinder head temperature thermocouple.
+- AM.III.D.S13 [S] Inspect EGT probes.
+- AM.III.D.S14 [S] Locate and inspect engine low fuel pressure warning system components.
+- AM.III.D.S15 [S] Check aircraft engine manifold pressure gauge for proper operation.
+- AM.III.D.S16 [S] Inspect a manifold pressure system.
+- AM.III.D.S17 [S] Repair a low oil pressure warning system.
+- AM.III.D.S18 [S] Troubleshoot an EGT indicating system.
+- AM.III.D.S19 [S] Inspect an oil temperature probe.
+
+### AM.III.E — Task E. Engine Fire Protection Systems
+Seq: 32
+- AM.III.E.K1 [K] Types of fires and engine fire zones.
+- AM.III.E.K2 [K] Fire detection warning system operation.
+- AM.III.E.K3 [K] Fire detection system maintenance and inspection requirements.
+- AM.III.E.K4 [K] Fire extinguishing agents, types of systems, and operation.
+- AM.III.E.K5 [K] Fire extinguishing system maintenance and inspection.
+- AM.III.E.R1 [R] Container discharge cartridges.
+- AM.III.E.R2 [R] Extinguishing agents.
+- AM.III.E.R3 [R] Maintenance on circuits associated with electrically-activated container discharge cartridges (squibs).
+- AM.III.E.S1 [S] Troubleshoot and repair an engine fire detection system.
+- AM.III.E.S2 [S] Identify fire detection sensing units.
+- AM.III.E.S3 [S] Inspect fire detection continuous loop system.
+- AM.III.E.S4 [S] Inspect fire detection thermal switch or thermocouple system.
+- AM.III.E.S5 [S] Locate troubleshooting procedures for a fire detection system.
+- AM.III.E.S6 [S] Inspect engine fire extinguisher system blowout plugs.
+- AM.III.E.S7 [S] Inspect a turbine engine fire extinguisher container.
+- AM.III.E.S8 [S] Inspect fire extinguisher discharge circuit.
+- AM.III.E.S9 [S] Troubleshoot and repair a fire extinguishing system.
+- AM.III.E.S10 [S] Inspect a fire extinguisher container discharge cartridge (squib).
+- AM.III.E.S11 [S] Inspect fire extinguisher container and determine hydrostatic test requirements.
+- AM.III.E.S12 [S] Inspect flame detectors for operation.
+- AM.III.E.S13 [S] Check operation of fire warning press-to-test and troubleshoot faults.
+- AM.III.E.S14 [S] Identify continuous-loop fire detection system components.
+
+### AM.III.F — Task F. Engine Electrical Systems
+Seq: 33
+- AM.III.F.K1 [K] Generators.
+- AM.III.F.K2 [K] Alternators.
+- AM.III.F.K3 [K] Starter generators.
+- AM.III.F.K4 [K] Voltage regulators and overvoltage and overcurrent protection.
+- AM.III.F.K5 [K] DC generation systems.
+- AM.III.F.K6 [K] AC generation systems.
+- AM.III.F.K7 [K] The procedure for locating the correct electrical cable/wire size needed to fabricate a cable/wire.
+- AM.III.F.K8 [K] The purpose and procedure for paralleling a dual-generator electrical system.
+- AM.III.F.K9 [K] CSD and IDG systems and components.
+- AM.III.F.K10 [K] Engine electrical wiring, switches, and protective devices.
+- AM.III.F.R1 [R] Polarity when performing electrical system maintenance.
+- AM.III.F.R2 [R] Actions in response to a warning or caution annunciator light.
+- AM.III.F.R3 [R] Maintenance on energized aircraft circuits/systems.
+- AM.III.F.R4 [R] Routing and security of wiring near flammable fluid lines.
+- AM.III.F.S1 [S] Inspect engine electrical wiring, switches, and protective devices.
+- AM.III.F.S2 [S] Determine suitability of a replacement component by part number.
+- AM.III.F.S3 [S] Replace an engine-driven generator or alternator.
+- AM.III.F.S4 [S] Inspect an engine-driven generator or alternator in accordance with manufacturer’s instructions.
+- AM.III.F.S5 [S] Troubleshoot an aircraft electrical generating system.
+- AM.III.F.S6 [S] Remove and install an engine direct-drive electric starter.
+- AM.III.F.S7 [S] Troubleshoot a direct-drive electric starter system.
+- AM.III.F.S8 [S] Inspect an electrical system cable.
+- AM.III.F.S9 [S] Determine wire size for engine electrical system.
+- AM.III.F.S10 [S] Repair a broken engine electrical system wire.
+- AM.III.F.S11 [S] Replace a wire bundle lacing.
+- AM.III.F.S12 [S] Troubleshoot an electrical system using a schematic or wiring diagram.
+- AM.III.F.S13 [S] Fabricate a bonding jumper.
+- AM.III.F.S14 [S] Inspect a turbine engine starter generator.
+- AM.III.F.S15 [S] Inspect engine electrical connectors.
+
+### AM.III.G — Task G. Engine Lubrication Systems
+Seq: 34
+- AM.III.G.K1 [K] Types, grades, and uses of engine oil.
+- AM.III.G.K2 [K] Lubrication system operation and components.
+- AM.III.G.K3 [K] Wet-sump system.
+- AM.III.G.K4 [K] Dry-sump system.
+- AM.III.G.K5 [K] Chip detectors.
+- AM.III.G.K6 [K] Lubrication system maintenance, inspection, servicing, and analysis.
+- AM.III.G.K7 [K] Excessive aircraft engine oil consumption.
+- AM.III.G.R1 [R] Use or mixing of engine oils.
+- AM.III.G.R2 [R] Following other than manufacturer's recommendations regarding the use of engine lubricants.
+- AM.III.G.R3 [R] Handling, storage, and disposal of used lubricating oil.
+- AM.III.G.S1 [S] Inspect an oil cooler or oil lines.
+- AM.III.G.S2 [S] Determine the correct type of oil for a specific engine.
+- AM.III.G.S3 [S] Identify turbine engine oil filter bypass indicator.
+- AM.III.G.S4 [S] Determine approved oils for different climatic temperatures.
+- AM.III.G.S5 [S] Locate procedures for obtaining oil samples.
+- AM.III.G.S6 [S] Inspect an oil filter or screen.
+- AM.III.G.S7 [S] Perform oil pressure adjustment.
+- AM.III.G.S8 [S] Identify oil system components.
+- AM.III.G.S9 [S] Replace an oil system component.
+- AM.III.G.S10 [S] Identify oil system flow.
+- AM.III.G.S11 [S] Troubleshoot an engine oil pressure malfunction.
+- AM.III.G.S12 [S] Troubleshoot an engine oil temperature system.
+- AM.III.G.S13 [S] Identify types of metal found in an oil filter.
+- AM.III.G.S14 [S] Remove and inspect an engine chip detector.
+
+### AM.III.H — Task H. Ignition and Starting Systems
+Seq: 35
+- AM.III.H.K1 [K] Ignition system theory.
+- AM.III.H.K2 [K] Spark plug theory.
+- AM.III.H.K3 [K] Shower of sparks and impulse coupling.
+- AM.III.H.K4 [K] Three electrical circuits of a magneto system.
+- AM.III.H.K5 [K] Solid-state ignition systems.
+- AM.III.H.K6 [K] Digital engine control module (e.g., FADEC).
+- AM.III.H.K7 [K] Engine starters.
+- AM.III.H.K8 [K] Magneto system components and operation.
+- AM.III.H.K9 [K] Turbine engine ignition systems.
+- AM.III.H.R1 [R] Advanced and retarded ignition timing (piston engine).
+- AM.III.H.R2 [R] Maintenance on engines with capacitor discharge ignition systems.
+- AM.III.H.R3 [R] Working around reciprocating engines with an ungrounded magneto.
+- AM.III.H.S1 [S] Set magneto internal timing.
+- AM.III.H.S2 [S] Time magneto to engine.
+- AM.III.H.S3 [S] Remove, clean, and install spark plug.
+- AM.III.H.S4 [S] Troubleshoot and repair an ignition system.
+- AM.III.H.S5 [S] Inspect an electrical starting system.
+- AM.III.H.S6 [S] Inspect magneto breaker points.
+- AM.III.H.S7 [S] Inspect an ignition harness.
+- AM.III.H.S8 [S] Inspect a magneto impulse coupling.
+- AM.III.H.S9 [S] Troubleshoot an electrical starting system.
+- AM.III.H.S10 [S] Troubleshoot ignition switch circuit.
+- AM.III.H.S11 [S] Inspect and check gap of spark plugs.
+- AM.III.H.S12 [S] Identify the correct spark plugs used for replacement installation.
+- AM.III.H.S13 [S] Troubleshoot a turbine or reciprocating engine ignition system.
+- AM.III.H.S14 [S] Identify the correct igniter plug and replace turbine engine igniter plugs.
+- AM.III.H.S15 [S] Troubleshoot turbine engine igniters.
+- AM.III.H.S16 [S] Inspect turbine engine ignition system.
+- AM.III.H.S17 [S] Inspect igniters.
+
+### AM.III.I — Task I. Engine Fuel and Fuel Metering Systems
+Seq: 36
+- AM.III.I.K1 [K] Fuel/air ratio and fuel metering, and carburetor theory and operation.
+- AM.III.I.K2 [K] Float carburetor theory, components, operation, and adjustment.
+- AM.III.I.K3 [K] Pressure carburetor theory, operation, and adjustment.
+- AM.III.I.K4 [K] Continuous-flow fuel injection theory, components, operation, troubleshooting and adjustment.
+- AM.III.I.K5 [K] Digital engine control module (e.g., FADEC).
+- AM.III.I.K6 [K] Hydromechanical fuel control system design and components.
+- AM.III.I.K7 [K] Fuel nozzles and manifolds design, operation, and maintenance.
+- AM.III.I.K8 [K] Components, theory, and operation of turbine engine fuel metering system.
+- AM.III.I.K9 [K] Inspection requirements for an engine fuel system.
+- AM.III.I.K10 [K] Fuel system operation.
+- AM.III.I.K11 [K] Fuel heaters.
+- AM.III.I.K12 [K] Fuel lines.
+- AM.III.I.K13 [K] Fuel pumps.
+- AM.III.I.K14 [K] Fuel valves.
+- AM.III.I.K15 [K] Fuel filters.
+- AM.III.I.K16 [K] Engine fuel drains.
+- AM.III.I.R1 [R] Adjusting a turbine engine fuel control.
+- AM.III.I.R2 [R] Adjusting reciprocating engine fuel control systems.
+- AM.III.I.R3 [R] Handling of fuel metering system components that may contain fuel.
+- AM.III.I.R4 [R] Considerations during fuel system maintenance.
+- AM.III.I.R5 [R] Handling of engine fuel control units that may contain fuel.
+- AM.III.I.S1 [S] Inspect, troubleshoot, and repair a continuous-flow fuel injection system.
+- AM.III.I.S2 [S] Remove, inspect, and install a turbine engine fuel nozzle.
+- AM.III.I.S3 [S] Identify carburetor components.
+- AM.III.I.S4 [S] Identify fuel and air flow through a float-type carburetor.
+- AM.III.I.S5 [S] Remove and install a carburetor main metering jet.
+- AM.III.I.S6 [S] Inspect a carburetor fuel inlet screen.
+- AM.III.I.S7 [S] Adjust a continuous-flow fuel injection system.
+- AM.III.I.S8 [S] Inspect the needle, seat, and float level on a float-type carburetor.
+- AM.III.I.S9 [S] Remove and install a float-type carburetor.
+- AM.III.I.S10 [S] Adjust carburetor idle speed and mixture.
+- AM.III.I.S11 [S] Locate procedures for a turbine engine revolutions per minute (rpm) overspeed inspection.
+- AM.III.I.S12 [S] Inspect fuel metering cockpit controls for proper adjustment.
+- AM.III.I.S13 [S] Locate procedures for adjusting a hydromechanical fuel control unit.
+- AM.III.I.S14 [S] Locate and explain procedures for removing and installing a turbine engine fuel control unit.
+- AM.III.I.S15 [S] Identify components of an engine fuel system.
+- AM.III.I.S16 [S] Remove and install an engine-driven fuel pump.
+- AM.III.I.S17 [S] Inspect a remotely-operated fuel valve for proper operation.
+- AM.III.I.S18 [S] Locate and identify fuel selector placards.
+- AM.III.I.S19 [S] Inspect a main fuel filter assembly for leaks.
+- AM.III.I.S20 [S] Inspect fuel boost pump.
+- AM.III.I.S21 [S] Locate and identify a turbine engine fuel heater.
+- AM.III.I.S22 [S] Inspect fuel pressure warning light function.
+- AM.III.I.S23 [S] Adjust fuel pump fuel pressure.
+- AM.III.I.S24 [S] Inspect engine fuel system fluid lines and components.
+- AM.III.I.S25 [S] Troubleshoot abnormal fuel pressure.
+- AM.III.I.S26 [S] Locate the procedures for troubleshooting a turbine engine fuel heater system.
+- AM.III.I.S27 [S] Remove, clean, and reinstall an engine fuel filter.
+- AM.III.I.S28 [S] Troubleshoot engine fuel pressure fluctuation.
+- AM.III.I.S29 [S] Inspect fuel selector valve.
+- AM.III.I.S30 [S] Determine correct fuel nozzle spray pattern.
+
+### AM.III.J — Task J. Reciprocating Engine Induction and Cooling Systems
+Seq: 37
+- AM.III.J.K1 [K] Reciprocating engine induction and cooling system theory, components, and operation.
+- AM.III.J.K2 [K] Causes and effects of induction system icing.
+- AM.III.J.K3 [K] Superchargers and controls.
+- AM.III.J.K4 [K] Turbochargers, intercoolers, and controls.
+- AM.III.J.K5 [K] Augmenter cooling system.
+- AM.III.J.K6 [K] Induction system filtering.
+- AM.III.J.K7 [K] Carburetor heaters.
+- AM.III.J.K8 [K] Pressure cowling air flow and control.
+- AM.III.J.K9 [K] Reciprocating engine baffle and seal installation.
+- AM.III.J.K10 [K] Liquid cooling system theory, components, and operation.
+- AM.III.J.R1 [R] Maintenance on turbochargers.
+- AM.III.J.R2 [R] Ground operation of aircraft engines.
+- AM.III.J.R3 [R] Maintenance-related FOD.
+- AM.III.J.R4 [R] Chemicals used in liquid cooling systems.
+- AM.III.J.S1 [S] Inspect a carburetor heat system.
+- AM.III.J.S2 [S] Inspect an alternate air valve for proper operation.
+- AM.III.J.S3 [S] Inspect an induction system drain for proper operation.
+- AM.III.J.S4 [S] Inspect engine exhaust augmenter cooling system.
+- AM.III.J.S5 [S] Service an induction air filter.
+- AM.III.J.S6 [S] Inspect a turbocharger for leaks and security.
+- AM.III.J.S7 [S] Inspect and service a turbocharger waste gate.
+- AM.III.J.S8 [S] Inspect an induction system for obstruction.
+- AM.III.J.S9 [S] Inspect an air intake manifold for leaks.
+- AM.III.J.S10 [S] Locate the proper specifications for coolant used in a liquid-cooled engine.
+- AM.III.J.S11 [S] Inspect reciprocating engine cooling ducting (rigid or flexible) or baffle seals.
+- AM.III.J.S12 [S] Identify components of a turbocharger induction system.
+- AM.III.J.S13 [S] Identify exhaust augmenter-cooled engine components.
+- AM.III.J.S14 [S] Inspect an air inlet duct for security.
+- AM.III.J.S15 [S] Perform an induction and cooling system inspection.
+- AM.III.J.S16 [S] Repair a cylinder baffle.
+- AM.III.J.S17 [S] Inspect cylinder baffling.
+- AM.III.J.S18 [S] Inspect cowl flap system for normal operation.
+- AM.III.J.S19 [S] Inspect cylinder cooling fins.
+
+### AM.III.K — Task K. Turbine Engine Air Systems
+Seq: 38
+- AM.III.K.K1 [K] Air cooling system theory, components, and operation.
+- AM.III.K.K2 [K] Turbine engine cowling air flow.
+- AM.III.K.K3 [K] Turbine engine internal cooling.
+- AM.III.K.K4 [K] Turbine engine baffle and seal installation.
+- AM.III.K.K5 [K] Turbine engine insulation blankets and shrouds.
+- AM.III.K.K6 [K] Turbine engine induction system theory, components, and operation.
+- AM.III.K.K7 [K] Turbine engine bleed air system theory, components, and operation.
+- AM.III.K.K8 [K] Turbine engine anti-ice system
+- AM.III.K.R1 [R] Maintenance on compressor bleed air systems.
+- AM.III.K.R2 [R] Ground operation of aircraft engines following other than manufacturer's instructions.
+- AM.III.K.S1 [S] Perform an induction and cooling system inspection.
+- AM.III.K.S2 [S] Identify location of turbine engine insulation blankets.
+- AM.III.K.S3 [S] Identify turbine engine cooling air flow.
+- AM.III.K.S4 [S] Inspect turbine engine cooling ducting (rigid or flexible) or baffle seals.
+- AM.III.K.S5 [S] Inspect a turbine engine air intake anti-ice system.
+- AM.III.K.S6 [S] Identify turbine engine ice and rain protection system components.
+- AM.III.K.S7 [S] Inspect a particle separator.
+- AM.III.K.S8 [S] Inspect/check a bleed air system.
+
+### AM.III.L — Task L. Engine Exhaust and Reverser Systems
+Seq: 39
+- AM.III.L.K1 [K] Reciprocating engine exhaust system theory, components, operation, and inspection.
+- AM.III.L.K2 [K] Turbine engine exhaust system theory, components, operation, and inspection.
+- AM.III.L.K3 [K] Noise suppression theory, components, and operation (e.g., mufflers, hush kits, augmenter tubes).
+- AM.III.L.K4 [K] Thrust reverser theory, components, and operation.
+- AM.III.L.R1 [R] Maintenance and inspection of exhaust system components.
+- AM.III.L.R2 [R] Operation of turbine engine reversing systems.
+- AM.III.L.R3 [R] Operation of reciprocating engines with exhaust systems leaks.
+- AM.III.L.R4 [R] Exhaust system failures.
+- AM.III.L.R5 [R] Ground operation of aircraft engines.
+- AM.III.L.S1 [S] Identify the type of exhaust system on a particular aircraft.
+- AM.III.L.S2 [S] Inspect a turbine engine exhaust system component.
+- AM.III.L.S3 [S] Inspect a reciprocating engine exhaust system.
+- AM.III.L.S4 [S] Inspect exhaust system internal baffles or diffusers.
+- AM.III.L.S5 [S] Inspect exhaust heat exchanger.
+- AM.III.L.S6 [S] Locate procedures for testing and troubleshooting a turbine thrust reverser system.
+- AM.III.L.S7 [S] Perform a pressure leak check of a reciprocating engine exhaust system.
+
+### AM.III.M — Task M. Propellers
+Seq: 40
+- AM.III.M.K1 [K] Propeller theory and operation.
+- AM.III.M.K2 [K] Types of propellers and blade design.
+- AM.III.M.K3 [K] Pitch control and adjustment.
+- AM.III.M.K4 [K] Constant speed propeller and governor theory and operation.
+- AM.III.M.K5 [K] Turbine engine propeller reverse/beta range operation.
+- AM.III.M.K6 [K] Propeller servicing, maintenance, and inspection requirements.
+- AM.III.M.K7 [K] Procedures for removal and installation of a propeller.
+- AM.III.M.K8 [K] Propeller TCDS.
+- AM.III.M.K9 [K] Propeller synchronization systems.
+- AM.III.M.K10 [K] Propeller ice control systems.
+- AM.III.M.R1 [R] Ground operation.
+- AM.III.M.R2 [R] Propeller maintenance and inspections.
+- AM.III.M.S1 [S] Remove and install a propeller.
+- AM.III.M.S2 [S] Check blade static tracking.
+- AM.III.M.S3 [S] Inspect a propeller for condition and airworthiness.
+- AM.III.M.S4 [S] Measure propeller blade angle.
+- AM.III.M.S5 [S] Perform a minor repair to a metal propeller blade.
+- AM.III.M.S6 [S] Perform propeller lubrication.
+- AM.III.M.S7 [S] Locate and explain the procedures for balancing a fixed-pitch propeller.
+- AM.III.M.S8 [S] Adjust a propeller governor.
+- AM.III.M.S9 [S] Identify propeller range of operation.
+- AM.III.M.S10 [S] Perform a 100-hour inspection of a propeller and determine airworthiness.
+- AM.III.M.S11 [S] Determine what minor propeller alterations are acceptable using the propeller specifications, TCDS, and listings.
+- AM.III.M.S12 [S] Inspect and repair a propeller anti-icing or de-icing system.

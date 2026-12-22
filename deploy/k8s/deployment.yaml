@@ -1,0 +1,79 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: questions
+  labels: {app.kubernetes.io/name: questions}
+spec:
+  replicas: 2
+  revisionHistoryLimit: 5
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: {maxUnavailable: 0, maxSurge: 1}
+  selector:
+    matchLabels: {app.kubernetes.io/name: questions}
+  template:
+    metadata:
+      labels: {app.kubernetes.io/name: questions}
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8080"
+        prometheus.io/path: /metrics
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        seccompProfile: {type: RuntimeDefault}
+      # Spread the replicas so one node going down doesn't take the service.
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels: {app.kubernetes.io/name: questions}
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: questions
+          image: ghcr.io/starfireaviation/questions
+          ports: [{name: http, containerPort: 8080}]
+          envFrom:
+            - configMapRef: {name: questions-config}
+          env:
+            - name: DATABASE_URL
+              valueFrom: {secretKeyRef: {name: questions-db-app, key: uri}}
+            # Generation is off until this secret exists; see docs/deploy.md.
+            - name: ANTHROPIC_API_KEY
+              valueFrom: {secretKeyRef: {name: questions-anthropic, key: api-key, optional: true}}
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            capabilities: {drop: [ALL]}
+          resources:
+            requests: {cpu: 20m, memory: 48Mi}
+            limits: {memory: 192Mi}
+          # The service waits up to two minutes for the database before it
+          # listens; the first deployment creates both together.
+          startupProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 5
+            failureThreshold: 36
+          livenessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 20
+            timeoutSeconds: 3
+          # Ready once the questions have loaded; it stays ready if the
+          # database later goes down, since it answers from memory.
+          readinessProbe:
+            httpGet: {path: /readyz, port: http}
+            periodSeconds: 5
+            timeoutSeconds: 3
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: questions
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels: {app.kubernetes.io/name: questions}
