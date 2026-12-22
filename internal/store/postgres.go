@@ -21,6 +21,11 @@ var schema string
 // schema or the starter questions.
 const startLock = 0x51_0e57
 
+// connectTimeout bounds one attempt to connect. Without it, an attempt whose
+// packets are dropped (a network rule not in place yet) hangs for minutes, and
+// no other is made.
+var connectTimeout = 5 * time.Second
+
 const columns = `id, acs_code, text, answers, explanation, reference, status, source, reviewed_by, created_at, updated_at`
 
 // Postgres is a Store in PostgreSQL.
@@ -33,6 +38,7 @@ func OpenPostgres(ctx context.Context, url string) (*Postgres, error) {
 		return nil, errors.New("DATABASE_URL is not a PostgreSQL URL") // err may repeat the password
 	}
 	cfg.MaxConns = 4
+	cfg.ConnConfig.ConnectTimeout = connectTimeout
 	pool, err := pgxpool.NewWithConfig(ctx, cfg)
 	if err != nil {
 		return nil, err
