@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/starfireaviation/questions/compare/v0.1.1...v0.1.2) (2026-12-22)
+
+
+### Bug fixes
+
+* keep serving while a pod is being replaced ([c37d1fb](https://github.com/starfireaviation/questions/commit/c37d1fb065e1d5985508a3ac68480278cec559b5))
+
 ## [0.1.1](https://github.com/starfireaviation/questions/compare/v0.1.0...v0.1.1) (2026-12-22)
 
 
